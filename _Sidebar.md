@@ -11,8 +11,8 @@
 
 * [Report a bug](https://github.com/rdagumampan/yuniql/issues/new)
 * [Request a feature](https://github.com/rdagumampan/yuniql/issues/new)
-* [Chat on gitter](https://gitter.im/yuniql/community)
-* [Tag #yuniql on twitter](https://twitter.com/)
+* [Gitter](https://gitter.im/yuniql/yunql)
+* [Twitter](https://twitter.com/)
 * [Blogs and other resources](http://www.rdagumampan.com)
 
 ## Releases
