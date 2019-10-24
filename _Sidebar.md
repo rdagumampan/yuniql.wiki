@@ -19,4 +19,4 @@
 
 * [Nuget](https://)
 * [Docker images](https://)
-* [Change log] (https://)
+* [Change log](https://)
