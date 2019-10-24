@@ -7,10 +7,16 @@
 * [Bulk import data during migration](https://github.com/rdagumampan/yuniql/tree/master/docs/05-how-to-bulk-load-data-during-migration.md)
 * [Best practices](https://github.com/rdagumampan/yuniql/tree/master/docs/06-best-practices)
 
-## Contribute & support
+## Contributing & support
 
-- [Report a bug](https://github.com/rdagumampan/yuniql/issues/new)
-- [Request a feature](https://github.com/rdagumampan/yuniql/issues/new)
-- [Gitter chat](https://gitter.im/yuniql/community)
-- [Twitter #yuniql](https://twitter.com/)
-- [Blogs and other resources](http://www.rdagumampan.com)
+* [Report a bug](https://github.com/rdagumampan/yuniql/issues/new)
+* [Request a feature](https://github.com/rdagumampan/yuniql/issues/new)
+* [Gitter chat](https://gitter.im/yuniql/community)
+* [Twitter #yuniql](https://twitter.com/)
+* [Blogs and other resources](http://www.rdagumampan.com)
+
+## Releases
+
+* [Nuget](https://)
+* [Docker images](https://)
+* [Change log] (https://)
