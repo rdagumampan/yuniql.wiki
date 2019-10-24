@@ -1,6 +1,5 @@
 ### Getting started
---
-
+***
 1. [How yuniql works](https://github.com/rdagumampan/yuniql/tree/master/docs/01-how-yuniql-works.md)
 2. [Getting started](https://github.com/rdagumampan/yuniql/tree/master/docs/02-getting-started.md)
 3. [Baseline your database](https://github.com/rdagumampan/yuniql/tree/master/docs/03-how-to-baseline-your-database.md)
