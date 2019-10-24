@@ -5,8 +5,8 @@
 
 ## Digging deeper
 * [How yuniql works](https://github.com/rdagumampan/yuniql/tree/master/docs/01-how-yuniql-works.md)
-* [Use token replacement](https://github.com/rdagumampan/yuniql/tree/master/docs/04-how-to-use-token-replacement.md)
-* [Bulk import data during migration](https://github.com/rdagumampan/yuniql/tree/master/docs/05-how-to-bulk-load-data-during-migration.md)
+* [Token replacement](https://github.com/rdagumampan/yuniql/tree/master/docs/04-how-to-use-token-replacement.md)
+* [Bulk import data](https://github.com/rdagumampan/yuniql/tree/master/docs/05-how-to-bulk-load-data-during-migration.md)
 * [Best practices](https://github.com/rdagumampan/yuniql/tree/master/docs/06-best-practices)
 
 ## Contributing & support
