@@ -1,5 +1,3 @@
-### How to baseline your database
-
 A baseline version is your `v0.00` of your database schema. A baseline version helps create full visibility of your schema evolution. We identified three approaches to baselining databases:
 1. Visual model first
 2. Script first
