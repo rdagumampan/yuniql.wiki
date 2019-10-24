@@ -4,6 +4,8 @@
 * [Setting up new database](https://github.com/rdagumampan/yuniql/tree/master/docs/03-how-to-baseline-your-database.md)
 
 ## Digging deeper
+
+* [How yuniql works](https://github.com/rdagumampan/yuniql/tree/master/docs/01-how-yuniql-works.md)
 * [Token replacement](https://github.com/rdagumampan/yuniql/tree/master/docs/04-how-to-use-token-replacement.md)
 * [Bulk import data](https://github.com/rdagumampan/yuniql/tree/master/docs/05-how-to-bulk-load-data-during-migration.md)
 * [Best practices](https://github.com/rdagumampan/yuniql/tree/master/docs/06-best-practices)
