@@ -12,4 +12,4 @@
 - [Report a bug](https://github.com/rdagumampan/yuniql/issues/new)
 - [Request a feature](https://github.com/rdagumampan/yuniql/issues/new)
 - [Gitter chat](https://gitter.im/yuniql/community)
-- [Twitter #yuniql](https://twitter.com/) on Twitter
+- [Twitter #yuniql](https://twitter.com/)
