@@ -1,4 +1,4 @@
-## Getting started
+## Getting started - windows
 
 * [Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
 * [Setting up new database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
