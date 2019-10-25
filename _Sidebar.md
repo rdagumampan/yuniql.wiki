@@ -6,6 +6,11 @@
 ## Digging deeper
 
 * [How yuniql works](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)
+	* [`yuniql init`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)
+	* [`yuniql vnext`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)
+	* [`yuniql run`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)
+	* [`yuniql verify`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)
+	* [`yuniql info`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)	
 * [Token replacement](https://github.com/rdagumampan/yuniql/wiki/How-to-use-yuniql-token-replacement)
 * [Bulk import data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-load-data-during-migration)
 * [Best practices](https://github.com/rdagumampan/yuniql/wiki/Best-practices)
