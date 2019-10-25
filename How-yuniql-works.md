@@ -39,7 +39,13 @@ When you run `yuniql run` the first time, it inspects the target database and cr
 
   `yuniql run -k "Token1=TokenValue1,Token2=TokenValue2,Token3=TokenValue3"`
   - Replace each tokens in each script file. This is very helful when you have environment specific sql-statements such as cross-server queries where database names are suffixed by the environment.
-  
+
+#### yuniql verify
+
+When you run `yuniql verify`, it checks if all of your version can be executed successfuly without errors. We run through all the non-versioned script folders (except `_init`) and all migration steps that `yuninql run` takes but without committing the transaction. All changes are rolledback after a successful verification run.
+
+Because it relies on an existing database, you can only use `verify` on database already baselined or versioned.
+
 #### yuniql info
 
 `yuniql info` shows all version currently present in the target database
