@@ -27,6 +27,7 @@ You may also pass the tokens as a series of key/value pairs separated by comma.
 ```bash
 yuniql run -k "token-key1=token-value1,token-key2=token-value2" -c "<you-dev-connection-string>"
 yuniql run -k "token-key1=token-value1" -k "token-key2=token-value2" -c "<you-dev-connection-string>"
+```
 
 #### Found bugs?
 
