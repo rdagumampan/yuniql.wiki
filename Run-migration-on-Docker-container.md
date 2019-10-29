@@ -16,8 +16,17 @@ yuniql-nightly> dir /O:N
 10/21/2019  22:41                   .gitignore
 ```
 
-```
+```bash
 docker build -t <your-project-name> .
 docker run <your-project-name> -c "your-connection-string"
 docker logs <container-id> -f
 ```
+
+#### How does this works?
+When you call `docker build`, we pull the base image containing the nightly build of `yuniql`. All of you local structure is copied into the image. When you call `docker run`, `yuniql` will pickup the scripts and executes them.
+
+>NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts.
+
+#### Found bugs?
+
+Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
