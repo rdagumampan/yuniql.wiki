@@ -23,9 +23,9 @@ docker logs <container-id> -f
 ```
 
 #### How does this works?
-When you call `docker build`, we pull the base image containing the nightly build of `yuniql`. All of you local structure is copied into the image. When you call `docker run`, `yuniql` will pickup the scripts and executes them.
+When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
 
->NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts.
+>NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts esp for cloud-based databases.
 
 #### Found bugs?
 
