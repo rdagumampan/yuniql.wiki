@@ -8,7 +8,7 @@ Typically, we don't start our databases by hand-writing sql scripts, instead we 
 
 In this approach, you can generate all scripts from tool and place all scripts and directories inside `v0.00`. yuniql will discover and execute scripts in all directories and subdirectories.
 
-```
+```bash
 yuniqlx init
 cd v0.00
 dir /O:N
@@ -22,7 +22,7 @@ dir /O:N
 #### Script first
 For smaller databases especially those attached to microservices, the model is relatively small and tables can be scripted on the go. Its simple and you can manually place all your scripts in order in `v0.00`. Scripts are executed in order by file name.
 
-```
+```bash
 yuniqlx init
 cd v0.00
 dir /O:N
@@ -36,19 +36,26 @@ dir /O:N
 
 `yuniqlx baseline` is an experimental feature where we automate the script-generation of primary database objects and place results in `v0.00` of your migration project.  A command flow would look like this:
 
-1. Download `yuniqlx` here.
-{INSERT_YUNIQLX_DOWNLOAD_LINK}
+1. [Download `yuniqlx` here](https://ci.appveyor.com/api/buildjobs/fqmphdr60lamkqvx/artifacts/yuniqlx-nightly.zip)
+2. Setup your local workspace
 
-2. Baseline your db
-
-```
-yuniqlx init
-yuniqlx baseline -c <your-reference-database-connection-string>
-
-yuniqlx run -a -c <your-target-database-connection-string>
+```bash
+yuniql init
 ```
 
->NOTE: `yuniqlx` is an expanded build with support for `baseline` automation. Because it's not everyday that we do baseline plus its heavy references to Sql Server SMO, I don't want to make this part of every release.
+3. Baseline your db
+
+```bash
+yuniqlx baseline -c <your-source-database-connection-string> -p <your-v0.00-directory-path>
+```
+
+4. Run your migration
+
+```bash
+yuniql run -c <your-source-database-connection-string> -a
+```
+
+>NOTE: `yuniqlx` is an experimental feature and released as separate package. Because it's not everyday that we do baseline plus its heavy references to Sql Server SMO, I don't want to make this part of every release.
 
 #### Found bugs?
 
