@@ -27,9 +27,9 @@ yuniqlx init
 cd v0.00
 dir /O:N
 
-10/21/2019  22:41                   setup-tables.sql
-10/21/2019  22:41                   setup-stored-procedures.sql
-10/21/2019  22:41                   initialize-tables.sql
+10/21/2019  22:41                   01-setup-tables.sql
+10/21/2019  22:41                   02-setup-stored-procedures.sql
+10/21/2019  22:41                   03-initialize-tables.sql
 ```
 
 #### `yuniqlx baseline`
