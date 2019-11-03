@@ -39,7 +39,7 @@ You may also [download manually here](https://ci.appveyor.com/api/projects/rdagu
 4. Run migration<br>
 The following commands yunql to discover the folder, create the target database if it doesn't exist and run all migration steps in the order they are listed. This includes `.sql` files, directories, subdirectories, and csv files.
 	```bash
-	yuniql run -a
+	yuniql run -a -k "VwColumnPrefix1=Vw1,VwColumnPrefix2=Vw2"
 	yuniql info
 
 	Version         Created                         CreatedBy
