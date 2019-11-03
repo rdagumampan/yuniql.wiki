@@ -29,7 +29,7 @@ Skip this if prefer to use a local or other server instance.
 
 #### II. Run your first migration
 
-1. Download yuniql. You may also download manually [here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
+1. Download yuniql
 
 	```powershell
 	powershell Invoke-WebRequest -Uri https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip -OutFile  "c:\temp\yuniql-nightly.zip"
@@ -130,7 +130,7 @@ The `vnext -M` creates a new major version with format `v{major}.{minor}`. You c
 	<br>
 	<img align="center" src="https://github.com/rdagumampan/yuniql/raw/master/assets/visitordb-screensot-ssms.png" width="700">
 
-9. Initialize git repo
+9. Initialize `git` repo
 
 	```git
 	git init
