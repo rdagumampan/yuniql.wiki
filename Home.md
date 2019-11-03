@@ -26,15 +26,14 @@
 	```
 
 3. Set your default connection string where we can execute the migration into.<br>
-	- Using standard connection vis sql account<br>
-	`Server=<server-name>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
+	- Using an sql account<br>
+	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
 	- Using trusted connection<br>
-	`Server=.;Database=VisitorDB;Trusted_Connection=True;`<br><br>
+	`Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
 
 	```bash
 	SETX YUNIQL_CONNECTION_STRING "<your-target-connection-string>"
 	```
-
 
 4. Run migration
 	```bash
@@ -42,9 +41,9 @@
 	yuniql info
 
 	Version         Created                         CreatedBy
-	v0.00           2019-10-21T21:16:48.8130000     sa
-	v1.00           2019-10-21T21:16:49.4130000     sa
-	v1.01           2019-10-21T21:16:49.4130000     sa
+	v0.00           2019-11-03T16:29:36.0130000     DESKTOP-ULR8GDO\rdagumampan
+	v1.00           2019-11-03T16:29:36.0600000     DESKTOP-ULR8GDO\rdagumampan
+	v1.01           2019-11-03T16:29:36.1130000     DESKTOP-ULR8GDO\rdagumampan
 	```
 
 5. Verify results with SSMS or your preferred SQL client
