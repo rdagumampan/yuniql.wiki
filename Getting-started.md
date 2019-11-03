@@ -127,8 +127,10 @@ The `vnext -M` creates a new major version with format `v{major}.{minor}`. You c
 	git commit -m "This is my first yuniql migration"
 	```
 
-10. Create destination git repo and push your changes.
+10. Create destination `git` repo and `push` your changes.
 You may use any other git provider and replace the `.git` folder.
+
+	<img src="assets/yuniql-test-repo.png" width="450" height="200">
 
 	```bash
 	git remote add origin https://github.com/{your-github-account}/{your-github-database-repo}.git
