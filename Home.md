@@ -17,18 +17,24 @@
 	git clone https://github.com/rdagumampan/yuniql c:\temp\yuniql
 	```
 
-2. Set your default connection string where we can execute the migration into
-	```bash
-	SETX YUNIQL_CONNECTION_STRING "<your-target-connection-string>"
-	```
-
-3. Download `yuniql`. You may also download manually [here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
+2. Download `yuniql`. You may also download manually [here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
 
 	```bash
 	powershell Invoke-WebRequest -Uri https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip -OutFile  "c:\temp\yuniql\yuniql-nightly.zip"
 	powershell Expand-Archive "c:\temp\yuniql\yuniql-nightly.zip" -DestinationPath "c:\temp\yuniql\examples\visitph-db"
 	cd c:\temp\yuniql\examples\visitph-db
 	```
+
+3. Set your default connection string where we can execute the migration into.<br>
+	- Using standard connection vis sql account<br>
+	`Server=<server-name>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
+	- Using trusted connection<br>
+	`Server=.;Database=VisitorDB;Trusted_Connection=True;`<br><br>
+
+	```bash
+	SETX YUNIQL_CONNECTION_STRING "<your-target-connection-string>"
+	```
+
 
 4. Run migration
 	```bash
