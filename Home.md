@@ -26,6 +26,8 @@ You may also [download manually here](https://ci.appveyor.com/api/projects/rdagu
 	cd c:\temp\yuniql\examples\visitph-db
 	```
 
+	>`Expand-Archive` requires at least powershell v5.0+ running on your machine
+
 3. Set your default connection string to target database<br>
 	- Using an sql account<br>
 	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
