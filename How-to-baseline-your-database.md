@@ -3,7 +3,7 @@ A baseline version is your `v0.00` of your database schema. A baseline version h
 2. Script first
 3. `yuniqlx baseline`
 
-#### A. Visual Model First
+#### Strategy 1: Visual Model First
 Typically, we don't start our databases by hand-writing sql scripts, instead we use visual modelling tools such as SSMS, SSDT, IDERA, Sparx EA and similar tools. Especially for larger DW and RDBMS projects, the scripts comes last as a result of good-enough ER model. The scripts are then generated from the tool and this would make a sufficient starting point for baselining the db schema.
 
 In this approach, you can generate all scripts from tool and place all scripts and directories inside `v0.00`. yuniql will discover and execute scripts in all directories and subdirectories.
@@ -19,7 +19,7 @@ dir /O:N
 10/21/2019  22:41    <DIR>          views
 ```
 
-#### B. Script first
+#### Strategy 2: Script first
 For smaller databases especially those attached to microservices, the model is relatively small and tables can be scripted on the go. Its simple and you can manually place all your scripts in order in `v0.00`. Scripts are executed in order by file name.
 
 ```bash
@@ -32,7 +32,7 @@ dir /O:N
 10/21/2019  22:41                   03-initialize-tables.sql
 ```
 
-#### C. `yuniqlx baseline`
+#### Strategy 3: `yuniqlx baseline`
 
 `yuniqlx baseline` is an experimental feature where we automate the script-generation of primary database objects and place results in `v0.00` of your migration project.  A command flow would look like this:
 
