@@ -2,10 +2,11 @@ This 10-step tutorial shows you how to deploy your first sql-based migration int
 
 #### I. Prepare your environment
 
-1. Deploy a sql server linux container
+1. Deploy a sql server linux container<br>
+Skip this if prefer to use a local or other server instance.
 
 	```bash
-	docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Manila2050!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+	docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=<YourStrong@Passw0rd\>" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 	```
 	```
 	docker ps
@@ -15,9 +16,15 @@ This 10-step tutorial shows you how to deploy your first sql-based migration int
 	```
 
 2. Configure your connection string
+	- Using an sql account in the running containier<br>
+	`Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>`
+	- Using an sql account in local or remote instance<br>
+	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
+	- Using trusted connection<br>
+	`Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
 
 	```bash
-	SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=HelloYuniqlDb;User Id=SA;Password=Manila2050!" 
+	SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>" 
 	```
 
 #### II. Run your first migration
