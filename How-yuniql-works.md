@@ -44,7 +44,7 @@ When you run `yuniql run` the first time, it inspects the target database and cr
 
 When you run `yuniql verify`, it checks if all your versions can be executed without errors. It runs through all the non-versioned script folders (except `_init`) and all migration steps that `yuninql run` takes but without committing the transaction. All changes are rolledback after a successful verification run.
 
->Because it relies on an existing database, you can only use `verify` on database already baselined or versioned.
+>NOTE: Because it relies on an existing database, you can only use `verify` on database already baselined or versioned.
 
 #### yuniql info
 
