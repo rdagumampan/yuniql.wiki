@@ -32,7 +32,7 @@ dir /O:N
 10/21/2019  22:41                   03-initialize-tables.sql
 ```
 
-#### C. Via `yuniqlx baseline`
+#### C. `yuniqlx baseline`
 
 `yuniqlx baseline` is an experimental feature where we automate the script-generation of primary database objects and place results in `v0.00` of your migration project.  A command flow would look like this:
 
