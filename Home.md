@@ -34,6 +34,11 @@
 	```bash
 	yuniql run -a
 	yuniql info
+
+	Version         Created                         CreatedBy
+	v0.00           2019-10-21T21:16:48.8130000     sa
+	v1.00           2019-10-21T21:16:49.4130000     sa
+	v1.01           2019-10-21T21:16:49.4130000     sa
 	```
 
 5. Verify results with SSMS or your preferred SQL client
