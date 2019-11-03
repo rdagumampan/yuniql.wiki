@@ -57,6 +57,10 @@ dir /O:N
 
 >NOTE: `yuniqlx` is an experimental feature and released as separate package. Because it's not everyday that we do baseline plus its heavy references to Sql Server SMO, I don't want to make this part of every release.
 
+#### Strategy X: Your Way
+
+The are certainly other ways to baseline your database and as long as SQL Parser and you can validate them in the target database, you can organize them in `v0.00` if yuniql and it will discover and execute them. 
+
 #### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
