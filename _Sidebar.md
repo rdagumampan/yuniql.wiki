@@ -14,6 +14,7 @@
 	* [`yuniql info`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-info)	
 * [Token replacement](https://github.com/rdagumampan/yuniql/wiki/How-to-use-yuniql-token-replacement)
 * [Bulk import data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-load-data-during-migration)
+* [Known issues](https://github.com/rdagumampan/yuniql/wiki/Known-issues)
 * [Best practices](https://github.com/rdagumampan/yuniql/wiki/Best-practices)
 
 ## Contributing & support
