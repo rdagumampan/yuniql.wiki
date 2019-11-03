@@ -59,7 +59,7 @@ dir /O:N
 
 #### Strategy X: Your Way
 
-The are certainly other ways to baseline your database and as long as SQL Parser and you can validate them in the target database, you can organize them in `v0.00` if yuniql and it will discover and execute them. 
+The are certainly other ways to baseline your database. As long as they they can be validated in your target database, it can be organized in `v0.00` of your yuniql project and they will be discovered and executed. 
 
 #### Found bugs?
 
