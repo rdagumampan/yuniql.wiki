@@ -1,6 +1,6 @@
 <img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> `yuniql` is a schema versioning and database migration tool for sql server. It follows the pure sql-based approach to manage schema evolution. This means all scripts are placed transparently as `.sql` files and versions are arranged as series of ordinary directories. Scripts are executed in the same order as they are list by your OS.
 
-#### Why yuniql?
+### Why yuniql?
 - Pure sql. All scripts are stored raw `.sql` files, no magic. 
 - Bulk import. Load up your master data and lookup tables from CSV files.
 - Cross platform. Works with windows and major linux distros. ***
@@ -9,3 +9,45 @@
 - Extensible. Excute custom built C# plugins for very special action. ***
 
 *** planned or being evaluated/developer/tested
+
+### Quick start
+
+1. Clone our examples
+	```bash
+	git clone https://github.com/rdagumampan/yuniql c:\temp\yuniql
+	```
+
+2. Set your default connection string where we can execute the migration into
+	```bash
+	SETX YUNIQL_CONNECTION_STRING "<your-target-connection-string>"
+	```
+
+3. Download `yuniql`. You may also download manually [here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
+
+	```bash
+	powershell Invoke-WebRequest -Uri https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip -OutFile  "c:\temp\yuniql\yuniql-nightly.zip"
+	powershell Expand-Archive "c:\temp\yuniql\yuniql-nightly.zip" -DestinationPath "c:\temp\yuniql\examples\visitph-db"
+	cd c:\temp\yuniql\examples\visitph-db
+	```
+
+4. Run migration
+	```bash
+	yuniql run -a
+	yuniql info
+	```
+
+5. Verify results with SSMS or your preferred SQL client
+	```sql
+	//SELECT * FROM [dbo].[Visitor]
+	VisitorID   FirstName   LastName    Address  Email
+	----------- ----------- ----------- ------------------------------------------
+	1000        Jack        Poole       Manila   jack.poole@never-exists.com
+	1001        Diana       Churchill   Makati   diana.churchill@never-exists.com
+	1002        Rebecca     Lyman       Rizal    rebecca.lyman@never-exists.com
+	1003        Sam         Macdonald   Batangas sam.macdonald@never-exists.com
+	1004        Matt        Paige       Laguna   matt.paige@never-exists.com
+	```
+	
+### Found bugs?
+
+Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
