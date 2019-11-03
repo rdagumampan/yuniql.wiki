@@ -17,7 +17,8 @@
 	git clone https://github.com/rdagumampan/yuniql c:\temp\yuniql
 	```
 
-2. Download latest `yuniql` build. You may also [download manually here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
+2. Download latest `yuniql` build. <br>
+You may also [download manually here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
 
 	```bash
 	powershell Invoke-WebRequest -Uri https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip -OutFile  "c:\temp\yuniql\yuniql-nightly.zip"
@@ -35,7 +36,8 @@
 	SETX YUNIQL_CONNECTION_STRING "<your-target-connection-string>"
 	```
 
-4. Run migration
+4. Run migration<br>
+The following commands yunql to discover the folder, create the target database if it doesn't exist and run all migration steps in the order they are listed. This includes `.sql` files, directories, subdirectories, and csv files.
 	```bash
 	yuniql run -a
 	yuniql info
@@ -46,7 +48,7 @@
 	v1.01           2019-11-03T16:29:36.1130000     DESKTOP-ULR8GDO\rdagumampan
 	```
 
-5. Verify results
+5. Verify results<br>
 Query tables with SSMS or your preferred SQL client
 	```sql
 	//SELECT * FROM [dbo].[Visitor]
