@@ -1,4 +1,4 @@
-This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server. For simplicity, we assume you have a Docker service running but you may choose any instance. Estimated completion time: 10 mins.
+This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server. It demonstrates all the major features of yuniql. For simplicity, we assume you have a Docker service running but you may choose any instance. Estimated completion time: 10 mins.
 
 #### I. Prepare your environment
 
@@ -29,6 +29,7 @@ This 10-step tutorial shows you how to deploy your first sql-based migration int
 	powershell Expand-Archive "c:\temp\yuniql-nightly.zip" -DestinationPath "c:\temp\yuniql-nightly"
 	cd c:\temp\yuniql-nightly
 	```
+	>`Expand-Archive` requires at least powershell v5.0+ running on your machine. You may also [download manually here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
 
 2. Initialize your workspace
 
@@ -119,6 +120,9 @@ The `vnext -M` creates a new major version with format `v{major}.{minor}`. You c
 	1003        Sam         Macdonald   Batangas sam.macdonald@never-exists.com
 	1004        Matt        Paige       Laguna   matt.paige@never-exists.com
 	```
+	<br>
+	<img align="center" src="https://github.com/rdagumampan/yuniql/raw/master/assets/visitordb-screensot-ssms.png" width="700">
+
 9. Initialize git repo
 
 	```git
