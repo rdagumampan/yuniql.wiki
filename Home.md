@@ -12,12 +12,12 @@
 
 ### Quick start
 
-1. Clone our examples
+1. Clone examples
 	```bash
 	git clone https://github.com/rdagumampan/yuniql c:\temp\yuniql
 	```
 
-2. Download `yuniql`. You may also download manually [here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
+2. Download latest `yuniql` build. You may also [download manually here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
 
 	```bash
 	powershell Invoke-WebRequest -Uri https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip -OutFile  "c:\temp\yuniql\yuniql-nightly.zip"
@@ -25,7 +25,7 @@
 	cd c:\temp\yuniql\examples\visitph-db
 	```
 
-3. Set your default connection string where we can execute the migration into.<br>
+3. Set your default connection string to target database<br>
 	- Using an sql account<br>
 	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
 	- Using trusted connection<br>
@@ -46,7 +46,8 @@
 	v1.01           2019-11-03T16:29:36.1130000     DESKTOP-ULR8GDO\rdagumampan
 	```
 
-5. Verify results with SSMS or your preferred SQL client
+5. Verify results
+Query tables with SSMS or your preferred SQL client
 	```sql
 	//SELECT * FROM [dbo].[Visitor]
 	VisitorID   FirstName   LastName    Address  Email
