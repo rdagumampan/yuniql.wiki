@@ -1,9 +1,9 @@
-<img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> `yuniql` is a schema versioning and database migration tool for sql server. It follows the pure sql-based approach to manage schema evolution. This means all scripts are placed transparently as `.sql` files and versions are arranged as series of ordinary directories. Scripts are executed in the same order as they are list by your OS.
+<img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> **`yuniql`** is a schema versioning and database migration tool made for sql server. It follows a pure sql-based approach to manage schema evolution. This means all scripts are placed transparently as `.sql` files and versions are arranged as series of ordinary directories. Scripts are executed in the same order as they are listed by your OS.
 
 ### Why yuniql?
-- Pure sql. All scripts are stored raw `.sql` files, no magic. 
+- It's pure sql. All scripts are stored raw `.sql` files, you have full control of your schema. 
 - Bulk import. Load up your master data and lookup tables from CSV files.
-- Cross platform. Works with windows and major linux distros. ***
+- Cross platform. Works with windows and major linux distros.
 - Devops pipelines ready. Agent tasks available in Az DevOps Market Place. ***
 - Docker container ready. Base images to host your scripts and execute.
 - Extensible. Excute custom built C# plugins for very special action. ***
@@ -12,30 +12,29 @@
 
 ### Quick start
 
-1. Clone examples
+1. Clone sample project
 	```bash
 	git clone https://github.com/rdagumampan/yuniql c:\temp\yuniql
+	cd c:\temp\yuniql\examples\visitph-db
 	```
 
-2. Download latest `yuniql` build. <br>
-You may also [download manually here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
+2. Download latest `yuniql` build<br>
 
 	```bash
 	powershell Invoke-WebRequest -Uri https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip -OutFile  "c:\temp\yuniql\yuniql-nightly.zip"
 	powershell Expand-Archive "c:\temp\yuniql\yuniql-nightly.zip" -DestinationPath "c:\temp\yuniql\examples\visitph-db"
-	cd c:\temp\yuniql\examples\visitph-db
 	```
 
-	>`Expand-Archive` requires at least powershell v5.0+ running on your machine
+	>`Expand-Archive` requires at least powershell v5.0+ running on your machine. You may also [download manually here](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-nightly.zip) and extract to desired directory.
 
-3. Set your default connection string to target database<br>
+3. Set default connection string to target database<br>
 	- Using an sql account<br>
 	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
 	- Using trusted connection<br>
 	`Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
 
 	```bash
-	SETX YUNIQL_CONNECTION_STRING "<your-target-connection-string>"
+	SETX YUNIQL_CONNECTION_STRING "Server=.\;Database=VisitorDB;Trusted_Connection=True;"
 	```
 
 4. Run migration<br>
