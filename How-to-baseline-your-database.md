@@ -9,7 +9,7 @@ Typically, we don't start our databases by hand-writing sql scripts, instead we 
 In this approach, you can generate all scripts from tool and place all scripts and directories inside `v0.00`. yuniql will discover and execute scripts in all directories and subdirectories.
 
 ```bash
-yuniqlx init
+yuniql init
 cd v0.00
 dir /O:N
 
@@ -23,7 +23,7 @@ dir /O:N
 For smaller databases especially those attached to microservices, the model is relatively small and tables can be scripted on the go. Its simple and you can manually place all your scripts in order in `v0.00`. Scripts are executed in order by file name.
 
 ```bash
-yuniqlx init
+yuniql init
 cd v0.00
 dir /O:N
 
