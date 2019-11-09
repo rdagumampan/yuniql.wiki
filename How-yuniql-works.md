@@ -54,7 +54,7 @@ When you run `yuniql verify`, it checks if all your versions can be executed wit
 
 `yuniql erase` discovers and executes all scripts placed in the `_erase` directory. This is especially useful in dev and test environment where teams cannot auto-create new database each test case. The execution is immutable and enclosed in single transaction. The list of objects to drop, the order of when they will be dropped must be manually prepared. 
 
->WARNING: Be very careful when using this function as it may have severe consequences when run in Production. Make sure you remove this pipeline task if you are cloning CI/CD pipelines from your DevOps tool.
+>WARNING: Be very careful when using this function as it has SEVERE consequences when run in PRODUCTION. Make sure you remove this pipeline task if you are cloning CI/CD pipelines from your DevOps tool.
 
 ### Found bugs?
 
