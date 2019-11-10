@@ -8,8 +8,8 @@
 When you run `yuniql init`, a baseline directory structure will be created automatically: 
 - *_init*: Initialization scripts. Executed once. This is called the first time you do `yuniql run`
 - *_pre*: Pre migration scripts. Executed every time before any version. 
-- *v0.00*: Migration folder. Executed once.
-- *_draft*: Scripts that have not been approved. Executed every time after the latest version.
+- *v0.00*: Baseline scripts. Executed once. This is called when you do `yuniql run`.
+- *_draft*: Scripts in progress. Scripts that you are currently working and have not moved to specific version directory yet. Executed every time after the latest version.
 - *_post*: Post migration scripts. Executed every time and always the last batch to run.
 - *_erase*: Database cleanup scripts. Executed once only when you do `yuniql erase`.
 - *Dockerfile*: A template docker file to run your migration with a base docker container with `yuniql` installed.
