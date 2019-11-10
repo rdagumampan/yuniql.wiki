@@ -1,6 +1,6 @@
 ## Getting started
 
-* [Step-by-step guide - windows](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
+* [Step-by-step guide](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
 * [Baseline your database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
 * [Migrate thru docker container](https://github.com/rdagumampan/yuniql/wiki/Run-migration-on-Docker-container)
 
