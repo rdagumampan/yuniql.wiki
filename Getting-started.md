@@ -53,6 +53,7 @@ The `vnext -M` creates a new major version with format `v{major}.{minor}`. You c
 	dir /O:N
 
 	10/21/2019  22:41    <DIR>          _draft
+	10/21/2019  22:41    <DIR>          _erase
 	10/21/2019  22:41    <DIR>          _init
 	10/21/2019  22:41    <DIR>          _post
 	10/21/2019  22:41    <DIR>          _pre
