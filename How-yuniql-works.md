@@ -11,6 +11,7 @@ When you run `yuniql init`, a baseline directory structure will be created autom
 - *v0.00*: Migration folder. Executed once.
 - *_draft*: Scripts that have not been approved. Executed every time after the latest version.
 - *_post*: Post migration scripts. Executed every time and always the last batch to run.
+- *_erase*: Placeholder for your database cleanup scripts. Executed when you run `yuniql erase`.
 - *Dockerfile*: A template docker file to run your migration with a base docker container with `yuniql` installed.
 - *README.md*: A template README file.
 - *.gitignore*: A template git ignore file to skip yuniql.exe from being committed.
