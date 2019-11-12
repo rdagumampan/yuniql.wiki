@@ -23,7 +23,8 @@ dotnet publish -c release -r win-x64 /p:publishsinglefile=true /p:publishtrimmed
 cd yuniql-cli
 dotnet publish -c release -r linux-x64 /p:publishsinglefile=true /p:publishtrimmed=true
 ```
-#### Running tests
+#### Running sqlserver-tests
+
 The following tests assumes you have an environment variable `YUNIQL_CONNECTION_STRING`. If the env variable is not present, it will be default into `Server=localhost,1400;Database={databaseName};User Id=SA;Password=P@ssw0rd!` where the database name is replaced by each test case id.
 
 ```console
@@ -32,7 +33,14 @@ dotnet build
 dotnet test
 ```
 
-#### Running with sql-server on container
+You may also run the following commands to instantiate a containerized sql server
+
+```console
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=HelloYuniqlDb;User Id=SA;Password=P@ssw0rd!"
+```
+
+#### Running sql-server tests with docker-compose
 The following commands deploys a stack of two containers; `db` and `test`. It creates an SQL Server - Developer Edition on a linux container and creates a test container to run yuniql integration tests.
 
 ```console
