@@ -19,7 +19,7 @@
 * [Known issues](https://github.com/rdagumampan/yuniql/wiki/Known-issues)
 * [Best practices](https://github.com/rdagumampan/yuniql/wiki/Best-practices)
 
-## Developer corner
+## Building solution
 
 * [Developer environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
 
