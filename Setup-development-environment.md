@@ -31,6 +31,14 @@ dotnet build
 dotnet test
 ```
 
+### Running with sql-server on container
+
+```console
+docker-compose down
+docker-compose build --no-cache
+docker-compose up
+```
+
 ### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
