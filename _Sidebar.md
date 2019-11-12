@@ -33,5 +33,5 @@
 ## Releases
 
 * [Nuget](https://)
-* [Docker images](https://cloud.docker.com/u/rdagumampan/repository/docker/rdagumampan/yuniql)
+* [Docker images](https://hub.docker.com/repository/docker/rdagumampan/yuniql)
 * [Change log](https://)
