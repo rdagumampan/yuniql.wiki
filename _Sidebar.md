@@ -2,7 +2,7 @@
 
 * [Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
 * [Baseline your database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
-* [Migrate with docker container](https://github.com/rdagumampan/yuniql/wiki/Run-migration-on-Docker-container)
+* [Migrate with docker](https://github.com/rdagumampan/yuniql/wiki/Run-migration-on-Docker-container)
 
 ## Digging deeper
 
