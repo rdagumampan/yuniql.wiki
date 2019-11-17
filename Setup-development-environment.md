@@ -1,9 +1,9 @@
-#### SDK Requirements
+#### Prerequisites
 * [.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
 * [VS Code / Visual Studio 2019](https://code.visualstudio.com/download)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
-#### Building the solution
+#### Building the code
 
 ```console
 cd yuniql-cli
