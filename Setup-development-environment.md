@@ -23,7 +23,7 @@ dotnet publish -c release -r win-x64 /p:publishsinglefile=true /p:publishtrimmed
 cd yuniql-cli
 dotnet publish -c release -r linux-x64 /p:publishsinglefile=true /p:publishtrimmed=true
 ```
-#### Running sqlserver-tests
+#### Running sqlserver-tests from shell/teminal
 
 The following tests assumes you have an environment variable `YUNIQL_CONNECTION_STRING`. If the env variable is not present, it will be default into `Server=localhost,1400;Database={databaseName};User Id=SA;Password=P@ssw0rd!` where the database name is replaced by each test case id.
 
