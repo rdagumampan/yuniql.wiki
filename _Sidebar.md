@@ -15,7 +15,7 @@
 	* [`yuniql erase`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-erase)	
 * [Token replacement](https://github.com/rdagumampan/yuniql/wiki/How-to-apply-token-replacement)
 * [Bulk import data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-import-data-during-migration)
-* [Supported db platforms](https://github.com/rdagumampan/yuniql/wiki/Supported-database-platforms)
+* [Supported databases](https://github.com/rdagumampan/yuniql/wiki/Supported-database-platforms)
 * [Known issues](https://github.com/rdagumampan/yuniql/wiki/Known-issues)
 * [Best practices](https://github.com/rdagumampan/yuniql/wiki/Best-practices)
 
