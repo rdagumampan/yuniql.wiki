@@ -2,7 +2,7 @@
 
 ```console
 cd yuniql-extensibility
-dotnet pack -c release -o nupkgs
+dotnet pack -p:packageversion=1.0.0-alpha -c release -o nupkgs
 ```
 
 ```console
