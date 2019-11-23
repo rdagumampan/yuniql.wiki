@@ -21,7 +21,9 @@
 
 ## Building the solution
 
-* [Developer environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
+* [Setup dev environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
+* [Build nuget packages](https://github.com/rdagumampan/yuniql/wiki/Build-nuget-packages)
+* [Build your own plugin] (https://github.com/rdagumampan/yuniql/wiki/Build-your-own-plugin)
 
 ## Contributing & support
 
