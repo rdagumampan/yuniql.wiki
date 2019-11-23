@@ -1,16 +1,6 @@
-
-
 ```console
-cd yuniql-extensibility
-dotnet pack -p:packageversion=1.0.0-alpha -c release -o nupkgs
-```
-
-```console
-cd yuniql-core
-dotnet pack -p:packageversion=1.0.0-alpha -c release -o nupkgs
-```
-
-```console
-cd yuniql-plugins\postgresql\src
-dotnet pack -p:packageversion=1.0.0-alpha -c release -o nupkgs
+dotnet pack ./yuniql-extensibility/Yuniql.Extensibility.csproj -p:packageversion=0.2.0 -c release -o nupkgs
+dotnet pack ./yuniql-core/Yuniql.Core.csproj -p:packageversion=0.2.0 -c release -o nupkgs
+dotnet pack ./yuniql-sqlserver/Yuniql.SqlServer.csproj -p:packageversion=0.2.0 -c release -o nupkgs
+dotnet pack ./yuniql-plugins/postgresql/src/Yuniql.PostgreSql.csproj -p:packageversion=0.2.0 -c release -o nupkgs
 ```
