@@ -30,7 +30,7 @@ The following tests assumes you have an environment variable `YUNIQL_CONNECTION_
 ```console
 cd yuniql-tests
 dotnet build
-dotnet test
+dotnet test -v n
 ```
 
 You may also run the following commands to instantiate a containerized sql server
