@@ -1,0 +1,9 @@
+***Work in progress
+
+|Name|Description|
+| --- | --- |
+|YUNIQL_PLATFORM||
+|YUNIQL_CONNECTION_STRING||
+|YUNIQL_PLUGINS||
+|YUNIQL_TEST_PLATFORM||
+|YUNIQL_TEST_CONNECTION_STRING||
