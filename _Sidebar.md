@@ -37,4 +37,4 @@
 
 * [Nuget](https://www.nuget.org/packages?q=Tags%3A%22yuniql%22)
 * [Docker images](https://hub.docker.com/repository/docker/rdagumampan/yuniql)
-* [Change log](https://)
+* [Release notes](https://)
