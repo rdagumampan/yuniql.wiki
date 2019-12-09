@@ -1,4 +1,4 @@
-This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server and store your version in a git repository. It demonstrates all the major features of yuniql. For simplicity, we assume you have a Docker service running but you may choose any instance. Estimated completion time: 10 mins.
+This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server and store your version in a git repository. It demonstrates all the major features of yuniql. For simplicity, we assume you have a Docker service running but you may choose any local/remote instance. <br>Estimated completion time: 10 mins.
 
 #### I. Prepare your environment
 
