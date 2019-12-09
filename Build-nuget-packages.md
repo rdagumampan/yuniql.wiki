@@ -1,4 +1,7 @@
-***Work in progress
+## Build and publish all `nuget` packages
+```console
+build-nupkgs.bat
+```
 
 ## Build and publish `Yuniql.Extensibility`
 ```console
