@@ -3,7 +3,7 @@ This 10-step tutorial shows you how to deploy your first sql-based migration int
 #### I. Prepare your environment
 
 1. Deploy a sql server linux container<br>
-Skip this if prefer to use a local or other server instance.
+Skip this if your prefer to use a local or remote server instance.
 
 	```bash
 	docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=<YourStrong@Passw0rd\>" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
