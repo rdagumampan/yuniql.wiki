@@ -24,6 +24,12 @@ dotnet pack ./yuniql-plugins/postgresql/src/Yuniql.PostgreSql.csproj -p:packagev
 dotnet nuget push ./nupkgs/Yuniql.PostgreSql.0.2.0.nupkg -k APIKEY -s https://api.nuget.org/v3/index.json
 ```
 
+### Build and publish `Yuniql.MySql`
+```console
+dotnet pack ./src/Yuniql.MySql.csproj -p:packageversion=$version -c release -o nupkgs
+dotnet nuget push ./nupkgs/Yuniql.MySql.$version.nupkg -k $apiKey -s https://api.nuget.org/v3/index.json
+```
+
 ### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
