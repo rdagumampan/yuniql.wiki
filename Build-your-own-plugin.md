@@ -14,7 +14,7 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 
 2. Use `Yuniql.Extensibility`
 
-	```
+	```console
 	dotnet add package Yuniql.Extensibility
 	```
 
@@ -34,7 +34,7 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 
 2. Use `Yuniql.Core`
 
-	```
+	```console
 	dotnet add package Yuniql.Core
 	```
 
@@ -79,7 +79,7 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 
 2. Configure your connection string
 
-	```bash
+	```console
 	cd yuniql-plugins\mysql\src
 	dotnet publish -c release -r win-x64
 
