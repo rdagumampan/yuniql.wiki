@@ -8,15 +8,15 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 
 1. Create a new project
 
-```console
-dotnet new classlib -o sqllite
-```
+	```console
+	dotnet new classlib -o sqllite
+	```
 
 2. Use `Yuniql.Extensibility`
 
-```
-dotnet add package Yuniql.Extensibility
-```
+	```
+	dotnet add package Yuniql.Extensibility
+	```
 
 3. Implement `IDataService`
 
@@ -28,53 +28,53 @@ dotnet add package Yuniql.Extensibility
 
 1. Create new test project
 
-```console
-dotnet new mstest -o unitests
-```
+	```console
+	dotnet new mstest -o unitests
+	```
 
 2. Use `Yuniql.Core`
 
-```
-dotnet add package Yuniql.Core
-```
+	```
+	dotnet add package Yuniql.Core
+	```
 
 3. Test run
 
-```csharp
-        [TestMethod]
-        public void TestBasicRun()
-        {
-            //arrange
-            //uses the samples project in the same directory as this test project
-            var workspacePath = Path.Combine(Directory.GetParent(Directory.GetParent(Directory.GetParent(Directory.GetParent(Environment.CurrentDirectory).ToString()).ToString()).ToString()).ToString(), "samples");
-            var connectionString = @$"Host=localhost;Port=5432;Username=app;Password=app;Database=yuniqldb_{Guid.NewGuid().ToString().Substring(0,4)}";
+	```csharp
+	[TestMethod]
+	public void TestBasicRun()
+	{
+		//arrange
+		//uses the samples project in the same directory as this test project
+		var workspacePath = Path.Combine(Directory.GetParent(Directory.GetParent(Directory.GetParent(Directory.GetParent(Environment.CurrentDirectory).ToString()).ToString()).ToString()).ToString(), "samples");
+		var connectionString = @$"Host=localhost;Port=5432;Username=app;Password=app;Database=yuniqldb_{Guid.NewGuid().ToString().Substring(0,4)}";
 
-            var traceService = new ConsoleTraceService();
-            var dataService = new MySqlDataService(traceService);
-            dataService.Initialize(connectionString);
+		var traceService = new ConsoleTraceService();
+		var dataService = new MySqlDataService(traceService);
+		dataService.Initialize(connectionString);
 
-            var bulkImportService = new MySqlBulkImportService(traceService);
-            bulkImportService.Initialize(connectionString);
+		var bulkImportService = new MySqlBulkImportService(traceService);
+		bulkImportService.Initialize(connectionString);
 
-            var testDataService = new MySqlTestDataService(dataService);
+		var testDataService = new MySqlTestDataService(dataService);
 
-            //act
-            var migrationService = new MigrationService(dataService, bulkImportService, traceService);
-            migrationService.Run(workspacePath, null, true, tokenKeyPairs: null, verifyOnly: false);
+		//act
+		var migrationService = new MigrationService(dataService, bulkImportService, traceService);
+		migrationService.Run(workspacePath, null, true, tokenKeyPairs: null, verifyOnly: false);
 
-            //assert
-            testDataService.CheckIfDbExist(connectionString).ShouldBeTrue();
-            testDataService.CheckIfDbObjectExist(connectionString, "company").ShouldBeTrue();
-            testDataService.CheckIfDbObjectExist(connectionString, "company_view").ShouldBeTrue();
-        }
-```
+		//assert
+		testDataService.CheckIfDbExist(connectionString).ShouldBeTrue();
+		testDataService.CheckIfDbObjectExist(connectionString, "company").ShouldBeTrue();
+		testDataService.CheckIfDbObjectExist(connectionString, "company_view").ShouldBeTrue();
+	}
+	```
 
 ## Platform test your plugin
 
 1. Prepare your database (pref with a container instance)
 	
 	```console
-	docker run --name postgresql -e POSTGRES_USER=app -e POSTGRES_PASSWORD=app -e POSTGRES_DB=yuniqldb  -d -p 5432:5432 postgres
+	docker run --name mysql -e MYSQL_ROOT_PASSWORD=app -d -p 3306:3306 mysql:latest --default-authentication-plugin=mysql_native_password
 	```
 
 2. Configure your connection string
@@ -95,7 +95,6 @@ dotnet add package Yuniql.Core
 	dotnet build
 	dotnet test -v n
 	```
-
 
 ## Found bugs?
 
