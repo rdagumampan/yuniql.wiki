@@ -1,10 +1,10 @@
 YUNIQL works with SqlServer by default while all other RDBMS platforms like MySql and PostgreSql are available as plugins. YUNIQL detects plugins by reflecting through the DLLs inside the `.plugins` folder of the workspace or from the value of environment variable `YUNIQL_PLUGINS`. These are the steps to implement your own plugin:
 
-#### Prerequisites:
+## Prerequisites:
 - .NET Core 3.0+ SDK
 - VSCode / VS 2019
 
-#### Build your plugin
+## Build your plugin
 
 1. Create a new project
 
@@ -24,7 +24,7 @@ dotnet add package Yuniql.Extensibility
 
 5. Implement `ITestDataService`
 
-#### Unit test your plugin
+## Unit test your plugin
 
 1. Create new test project
 
@@ -69,7 +69,7 @@ dotnet add package Yuniql.Core
         }
 ```
 
-#### Platform test your plugin
+## Platform test your plugin
 
 1. Prepare your database (pref with a container instance)
 	
@@ -97,6 +97,6 @@ dotnet add package Yuniql.Core
 	```
 
 
-#### Found bugs?
+## Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
