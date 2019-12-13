@@ -9,7 +9,7 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 1. Create a new project
 
 	```console
-	dotnet new classlib -o sqllite
+	dotnet new classlib -o mysql
 	```
 
 2. Use `Yuniql.Extensibility`
