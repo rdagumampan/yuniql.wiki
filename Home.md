@@ -1,12 +1,12 @@
 ### Why yuniql?
-- Raw SQL+. Versions are normal directories or folders. Scripts are series of plain old .sql files. Take full control of your schema. 
-- .NET Core Native. Released as self-contained .NET Core 3.0 application. Stand-alone .exe file, no need for .NET CLR or any runtime dependencies to be installed.
-- Bulk import. Load up your master data and lookup tables from CSV files.
-- DevOps friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
-- Docker ready. Base images to host your scripts and execute.
-- Cross platform. Works with windows and major linux distros.
+- It's raw SQL. Yuniql follows database-first approach to versioning your database. Versions are normal directories or folders. Scripts are series of plain old .sql files. Take full control of your schema. 
+- It's .NET Core Native. Released as self-contained .NET Core 3.0 application. Stand-alone .exe file on Windows and no need for .NET CLR or any runtime dependencies to be installed.
+- Bulk import. Load up your master data and lookup tables from CSV files. Powerful feature when provisioning fresh developer local databases.
+- DevOps Friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
+- Docker Ready. Base images to host your scripts and execute.
+- Cross-platform. Works with Windows and major Linux distros.
 - Extensible. Execute custom built C# plugins for very special action. ***
-- Open Source. Absolutely free for personal or commercial use. Released under Apache License version 2.0.
+- Open Source. Released under Apache License version 2.0. Absolutely free for personal or commercial use.
 
 *** planned or being evaluated/developer/tested
 
