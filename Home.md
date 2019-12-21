@@ -2,10 +2,10 @@
 
 ### Why yuniql?
 - It's raw SQL. Yuniql follows database-first approach to version your database. Versions are normal directories or folders. Scripts are series of plain old .sql files. No special tool or language required.
-- It's .NET Core Native. Released as a self-contained .NET Core 3.0 application, YUNIQL doesn't require any dependencies or CLR installed on the developer machine or CI/CD server. For windows, the yuniql.exe file is a ready-for-use on day 1.
-- Bulk import. Load up your master data and lookup tables from CSV files. A powerful feature when provisioning fresh developer local databases or taking large block of master data.
-- DevOps Friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
-- Docker Ready. Base images to host your scripts and execute.
+- It's .NET Core Native. Released as a self-contained .NET Core 3.0 application, YUNIQL doesn't require any dependencies or CLR installed on the developer machine or CI/CD server. For windows, the `yuniql.exe` file is a ready-for-use on day 1.
+- Bulk Import CSV. Load up your master data and lookup tables from CSV files. A powerful feature when provisioning fresh developer local databases or taking large block of master data.
+- DevOps Friendly. Azure Pipeline Tasks available in Az DevOps Market Place. `Use Yuniql` task acquires a specific version of the YUNIQL. `Run Yuniql` task runs database migrations with YUNIQL CLI using version acquired earlier.
+- Docker Ready. Each project is prepared for containerized execution using Yuniql base images. Dockerized database versions is cheap way to run migration on any CI/CD platform.
 - Cloud Ready. Platform tested for Azure SQL Database. Plugins for Amazon RDS and Google Cloud SQL are lined up for development. ***
 - Cross-platform. Works with Windows and major Linux distros.
 - Extensible. Execute custom built C# plugins for very special action. ***
