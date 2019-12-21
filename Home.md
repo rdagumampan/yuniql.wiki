@@ -1,5 +1,3 @@
-<img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> YUNIQL is a schema versioning and database migration tool made for sql server.
-
 ### Why yuniql?
 - Raw SQL+. Versions as normal directories, your scripts on series of plain old .sql files.. Take full control of your schema. 
 - .NET Core Native. Released as self-contained .NET Core 3.0 application. Stand-alone .exe file, no need for .NET CLR or any runtime dependencies to be installed.
