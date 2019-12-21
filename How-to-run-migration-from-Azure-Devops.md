@@ -1,4 +1,4 @@
-Run your database migration from Azure DevOps Pipelines. The tasks have zero dependencies to be installed on Agent Server. Find Yuniql on [Azure DevOps MarketPlace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions) and create these two tasks:
+Run your database migration from Azure DevOps Pipelines. The tasks have zero dependencies on Agent Server. Find Yuniql on [Azure DevOps MarketPlace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions) and create these two tasks:
 1. Use YUNIQL CLI
 2. Run YUNIQL CLI
 
