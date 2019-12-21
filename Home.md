@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> **`YUNIQL`** is a schema versioning and database migration tool made for sql server.
+<img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> YUNIQL is a schema versioning and database migration tool made for sql server.
 
 ### Why yuniql?
 - Raw SQL+. Versions as normal directories, your scripts on series of plain old .sql files.. Take full control of your schema. 
