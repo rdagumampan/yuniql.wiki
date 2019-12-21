@@ -12,6 +12,7 @@
 
 *** planned or being evaluated/developer/tested
 
+---
 ### To start using **`yuniql`**
 
 1. Clone sample project
@@ -63,7 +64,7 @@ Query tables with SSMS or your preferred SQL client
 	1003        Sam         Macdonald   Batangas sam.macdonald@never-exists.com
 	1004        Matt        Paige       Laguna   matt.paige@never-exists.com
 	```
-	
+---	
 ### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
