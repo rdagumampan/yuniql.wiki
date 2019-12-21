@@ -1,12 +1,14 @@
 <img align="right" src="https://github.com/rdagumampan/yuniql/blob/master/assets/yuniql-logo.png" width="200"> **`yuniql`** is a schema versioning and database migration tool made for sql server. It follows a pure sql-based approach to manage schema evolution. This means all scripts are placed transparently as `.sql` files and versions are arranged as series of ordinary directories. Scripts are executed in the same order as they are listed by your OS.
 
 ### Why yuniql?
-- It's pure sql. All scripts are stored as plain `.sql` text files, you have full control of your schema. 
+- Raw SQL+. Versions as normal directories, your scripts on series of plain old .sql files.. Take full control of your schema. 
+- .NET Core Native. Released as self-contained .NET Core 3.0 application. Stand-alone .exe file, no need for .NET CLR or any runtime dependencies to be installed.
 - Bulk import. Load up your master data and lookup tables from CSV files.
-- Cross platform. Works with windows and major linux distros.
+- DevOps friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
 - Docker ready. Base images to host your scripts and execute.
-- DevOps ready. Agent tasks available in Az DevOps Market Place. ***
+- Cross platform. Works with windows and major linux distros.
 - Extensible. Execute custom built C# plugins for very special action. ***
+- Open Source. Absolutely free for personal or commercial use. Released under Apache License version 2.0.
 
 *** planned or being evaluated/developer/tested
 
