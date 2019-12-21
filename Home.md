@@ -6,6 +6,7 @@
 - Bulk import. Load up your master data and lookup tables from CSV files. A powerful feature when provisioning fresh developer local databases or taking large block of master data.
 - DevOps Friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
 - Docker Ready. Base images to host your scripts and execute.
+- Cloud Ready. Platform tested for Azure SQL Database. Plugins for Amazon RDS and Google Cloud SQL are lined up for development. ***
 - Cross-platform. Works with Windows and major Linux distros.
 - Extensible. Execute custom built C# plugins for very special action. ***
 - Open Source. Released under Apache License version 2.0. Absolutely free for personal or commercial use.
