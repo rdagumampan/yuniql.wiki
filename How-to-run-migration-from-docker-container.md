@@ -1,26 +1,50 @@
-Run your database migration thru a docker container. This is specially helpful on linux environments and CI/CD pipelines as it facilitates your migration without having to worry any local installations or runtime dependencies. 
+Run your database migration thru a docker container. This is specially helpful on linux environments and CI/CD pipelines running on Linux Agents as it facilitates your migration without having to worry any local installations or runtime dependencies. 
 
-Assuming you have a local structure in place and a docker service running. To initiate such structure, call `yuniql init`.
+## Prepare database migration project
 
-```bash
-yuniql-nightly> yuniql init
-yuniql-nightly> dir /O:N
+1. Download the [latest yuniql build for windows](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-latest-win-x64.zip) and extract locally.
 
-10/21/2019  22:41    <DIR>          _draft
-10/21/2019  22:41    <DIR>          _init
-10/21/2019  22:41    <DIR>          _post
-10/21/2019  22:41    <DIR>          _pre
-10/21/2019  22:41    <DIR>          v0.00
-10/21/2019  22:41                   Dockerfile
-10/21/2019  22:41                   README.md
-10/21/2019  22:41                   .gitignore
-```
+2. Create new migration workspace<br>
 
-```bash
-docker build -t <your-project-name> .
-docker run <your-project-name> -c "your-connection-string"
-docker logs <container-id> -f
-```
+	```bash
+	yuniql-latest> yuniql init
+	yuniql-latest> dir /O:N
+
+	10/21/2019  22:41    <DIR>          _draft
+	10/21/2019  22:41    <DIR>          _init
+	10/21/2019  22:41    <DIR>          _post
+	10/21/2019  22:41    <DIR>          _pre
+	10/21/2019  22:41    <DIR>          v0.00
+	10/21/2019  22:41                   Dockerfile
+	10/21/2019  22:41                   README.md
+	10/21/2019  22:41                   .gitignore
+	```
+
+3. Create first script file `setup_tables.sql` on `v0.00`
+
+	```
+	CREATE TABLE [dbo].[Visitor](
+		[VisitorID] [int] IDENTITY(1000,1) NOT NULL,
+		[FirstName] [nvarchar](255) NULL,
+		[LastName] [varchar](255) NULL,
+		[Address] [nvarchar](255) NULL,
+		[Email] [nvarchar](255) NULL
+	) ON [PRIMARY];
+	GO
+	```
+
+4. Build docker image
+
+	```bash
+	docker build -t helloyuniql .
+	```
+
+5. Run migration from docker
+
+	```bash
+	docker run helloyuniql -c "<your-connection-string>" -a
+	docker logs helloyuniql -f
+	```
 
 #### How does this works?
 When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
