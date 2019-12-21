@@ -1,7 +1,7 @@
 >Our WIKI serve as documentation for using YUNIQL. If you find outdated content, inaccurate piece or would like us to create a topic or tutorial, please let us know by [creating an issue](https://github.com/rdagumampan/yuniql/issues/new).
 
 ### Why yuniql?
-- It's raw SQL. Yuniql follows database-first approach to versioning your database. Versions are normal directories or folders. Scripts are series of plain old .sql files. No special tool or language required.
+- It's raw SQL. Yuniql follows database-first approach to version your database. Versions are normal directories or folders. Scripts are series of plain old .sql files. No special tool or language required.
 - It's .NET Core Native. Released as self-contained .NET Core 3.0 application. YUINIWL is atand-alone .exe file on Windows and does not required the .NET CLR to be installed on dev machine or CI/CD agent server.
 - Bulk import. Load up your master data and lookup tables from CSV files. Powerful feature when provisioning fresh developer local databases or taking large block of master data.
 - DevOps Friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
