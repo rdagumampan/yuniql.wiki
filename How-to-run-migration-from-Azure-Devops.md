@@ -1,4 +1,4 @@
-Azure Pipelines Tasks are available in Market Place. The tasks has zero dependency to be installed on Agent Server. Running migration via Azure Pipelines with these two tasks:
+Run your database migration from Azure DevOps Pipelines. The tasks have zero dependencies to be installed on Agent Server. Find Yuniql on [Azure DevOps MarketPlace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions) and create these two tasks:
 1. Install YUNIQL CLI
 2. Run YUNIQL CLI
 
@@ -6,6 +6,7 @@ Azure Pipelines Tasks are available in Market Place. The tasks has zero dependen
 - Windows-based Agents
 
 ### Azure DevOps Pipelines (YAML)
+This sample uses a SqlServer Database project available in GitHub and deploy the database into an Azure SQL Database. See https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db.
 
 ``` yaml
 trigger:
