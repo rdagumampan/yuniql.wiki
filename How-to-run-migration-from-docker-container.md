@@ -36,13 +36,13 @@ Run your database migration thru a docker container. This is specially helpful o
 4. Build docker image
 
 	```bash
-	docker build -t helloyuniql .
+	docker build -t visitph-example .
 	```
 
 5. Run migration from docker
 
 	```bash
-	docker run hello-yuniql -c "<your-connection-string>" -a
+	docker run visitph-example -c "<your-connection-string>" -a
 	docker logs <your-container-id>-f
 	```
 
