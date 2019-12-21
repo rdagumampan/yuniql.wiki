@@ -51,6 +51,8 @@ Run your database migration thru a docker container. This is specially helpful o
 ## Setup an Azure DevOps Pipelines
 The following pipelines runs `visiph-db` project under `sqlserver-samples` into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db). You may clone the repo to test the pipelines.
 
+<img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-03.png">
+
 ### Agent task: Docker build
 ```yaml
 steps:
@@ -62,6 +64,7 @@ steps:
     arguments: '-t visitph-example'
     addPipelineData: false
 ```
+<img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-01.png">
 
 ### Agent task: Docker run
 
@@ -77,6 +80,8 @@ steps:
     arguments: 'visitph-example -c "$(AzSqlDemoDatabase)" --debug'
     addPipelineData: false
 ```
+
+<img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-02.png">
 
 #### How does this works?
 When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
