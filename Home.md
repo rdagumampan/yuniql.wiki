@@ -1,5 +1,5 @@
 ### Why yuniql?
-- Raw SQL+. Versions as normal directories, your scripts on series of plain old .sql files.. Take full control of your schema. 
+- Raw SQL+. Versions are normal directories or folders. Scripts are series of plain old .sql files. Take full control of your schema. 
 - .NET Core Native. Released as self-contained .NET Core 3.0 application. Stand-alone .exe file, no need for .NET CLR or any runtime dependencies to be installed.
 - Bulk import. Load up your master data and lookup tables from CSV files.
 - DevOps friendly. Azure Pipeline Tasks available in Az DevOps Market Place.
