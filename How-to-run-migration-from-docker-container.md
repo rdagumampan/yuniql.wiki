@@ -1,4 +1,4 @@
-You can run your migration thru a docker container. This is specially helpful on linux environments and CI/CD pipelines as it facilitates your migration without having to worry any local installations or runtime dependencies. 
+Run your database migration thru a docker container. This is specially helpful on linux environments and CI/CD pipelines as it facilitates your migration without having to worry any local installations or runtime dependencies. 
 
 Assuming you have a local structure in place and a docker service running. To initiate such structure, call `yuniql init`.
 
