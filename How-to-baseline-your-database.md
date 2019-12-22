@@ -1,6 +1,6 @@
 There are two industry approach to versioning your relational database. These are *Database-first* and *Code-first*. Arguments on both are valid and we have great literature online on [this debate](https://www.google.com/search?q=database+first+vs+code+first). Yuniql is a database first migration engine. This is article is based on assumption that you have preference on *Database-first* strategy.
 
-### Baselining Strategies in Database-first Development
+### Baselining strategies in database-first development
 Versioning your database begins with a Baseline. A Baseline version, is the `v0.00` of your database schema and master data. A baseline version helps create full visibility of your schema evolution. We identified two approaches to baselining databases:
 1. Visual model-first (new database projects)
 2. Sql script-first (new database projects)
