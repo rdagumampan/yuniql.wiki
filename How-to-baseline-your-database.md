@@ -1,13 +1,13 @@
 There are two industry approach to versioning your database. These are *Database-first* and *Code-first*. Arguments on either are valid and we have great literature online on [this debate](https://www.google.com/search?q=database+first+vs+code+first). This is article is based on assumption that you preferred to do *Database-first* strategy.
 
 ### Baselining Strategies
-Versioning your database begins with a Baseline. A Baseline version, is the `v0.00` of your database schema and master data. A baseline version helps create full visibility of your schema evolution. We identified three approaches to baselining databases:
-1. Visual model first
-2. Sql script first
-3. `yuniqlx baseline`
+Versioning your database begins with a Baseline. A Baseline version, is the `v0.00` of your database schema and master data. A baseline version helps create full visibility of your schema evolution. We identified two approaches to baselining databases:
+1. Visual model-first (new database projects)
+2. Sql script-first (new database projects)
+3. Sql script-dump from existing databases
 
 #### Strategy 1: Visual model-first
-Typically, we don't start our databases by hand-writing sql scripts, instead we use visual modelling tools such as SSMS, SSDT, IDERA, Sparx EA and similar tools. Especially for larger DW and RDBMS projects, the scripts comes last as a result of good-enough ER model. The scripts are then generated from the tool and this would make a sufficient starting point for baselining the db schema.
+Typically, we don't start our databases by hand-writing SQL scripts, instead we use visual modelling tools such as SSMS, SSDT, IDERA, Sparx EA and similar tools to create Entity-Relationship Diagrams (ERD). Especially for larger DW and RDBMS projects, the scripts comes last as a result of good-enough ERD model. The scripts are then generated from the tool and this would make a sufficient starting point for baselining the db schema.
 
 In this approach, you can generate all scripts from tool and place all scripts and directories inside `v0.00`. yuniql will discover and execute scripts in all directories and subdirectories.
 
@@ -35,7 +35,13 @@ dir /O:N
 10/21/2019  22:41                   03-initialize-tables.sql
 ```
 
-#### Strategy 3: Use `yuniqlx baseline`
+#### Strategy 3: Sql Script Dump
+
+For majority of use case, the database is already existing and running in Production. You can baseline your database by extracting and generating a baseline schema, supporting scripts and master data to produce a local database that is as-close as possible to Production but without the transaction data.
+
+You can generate scripts from existing SQL Server databases using SSMS. Other database platforms management tools may have similar capability.
+
+### Baselining with YuniqlX
 
 `yuniqlx baseline` is an experimental feature where we automate the script-generation of primary database objects and place results in `v0.00` of your migration project.  A command flow would look like this:
 
@@ -60,7 +66,7 @@ dir /O:N
 
 >NOTE: `yuniqlx` is an experimental feature and released as separate package. Because it's not everyday that we do baseline plus its heavy references to Sql Server SMO, I don't want to make this part of every release.
 
-#### Strategy X: Use your preferred way
+### Use your preferred way
 
 The are certainly other ways to baseline your database. As long as they they can be validated in your target database, it can be organized in `v0.00` of your yuniql project and they will be discovered and executed. 
 
