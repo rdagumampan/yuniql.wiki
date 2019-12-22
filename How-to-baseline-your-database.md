@@ -1,4 +1,4 @@
-There are two industry approach to versioning your database. These are *Database-first* and *Code-first*. Arguments on either are valid and we have great literature online on [this debate](https://www.google.com/search?q=database+first+vs+code+first). This is article is based on assumption that you preferred to do *Database first* strategy.
+There are two industry approach to versioning your database. These are *Database-first* and *Code-first*. Arguments on either are valid and we have great literature online on [this debate](https://www.google.com/search?q=database+first+vs+code+first). This is article is based on assumption that you preferred to do *Database-first* strategy.
 
 ### Baselining Strategies
 Versioning your database begins with a Baseline. A Baseline version the `v0.00` of your database schema. A baseline version helps create full visibility of your schema evolution. We identified three approaches to baselining databases:
