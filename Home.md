@@ -8,7 +8,6 @@
 - Docker Ready. Each project is prepared for containerized execution using Yuniql base images. A dockerized database project is cheap way to run migration on any CI/CD platform.
 - Cloud Ready. Platform tested for Azure SQL Database. Plugins for Amazon RDS and Google Cloud SQL are lined up for development. ***
 - Cross-platform. Works with Windows and major Linux distros.
-- Extensible. Execute custom built C# plugins for very special action. ***
 - Open Source. Released under Apache License version 2.0. Absolutely free for personal or commercial use.
 
 *** planned or being evaluated/developer/tested
