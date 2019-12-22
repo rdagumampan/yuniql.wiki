@@ -13,7 +13,7 @@
 *** planned or being evaluated/developer/tested
 
 ---
-### To start using **`yuniql`**
+### Quickstart with **`yuniql`**
 
 1. Clone sample project
 	```bash
