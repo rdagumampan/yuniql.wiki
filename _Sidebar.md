@@ -24,8 +24,8 @@
 ## Building the solution
 
 * [Setup dev environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
-* [Build nuget packages](https://github.com/rdagumampan/yuniql/wiki/Build-nuget-packages)
 * [Build your own plugin](https://github.com/rdagumampan/yuniql/wiki/Build-your-own-plugin)
+* [Build nuget packages](https://github.com/rdagumampan/yuniql/wiki/Build-nuget-packages)
 
 ## Contributing & support
 
@@ -36,6 +36,7 @@
 
 ## Releases
 
+* [Azure DevOps Marketplace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions)
 * [Nuget](https://www.nuget.org/packages?q=Tags%3A%22yuniql%22)
 * [Docker images](https://hub.docker.com/repository/docker/rdagumampan/yuniql)
 * [Release notes](https://)
