@@ -1,6 +1,6 @@
 Yuniql on ASP.NET Core allows you to run database migration when the service starts up. This ensures that database is always at latest compatible state before performing operations.
 
-### Migration in ASP.NET Core
+### Setup migration in ASP.NET Core
 
 ```csharp
 public class Startup
