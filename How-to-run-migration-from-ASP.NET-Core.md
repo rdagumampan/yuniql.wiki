@@ -1,10 +1,10 @@
 Yuniql on ASP.NET Core allows you to run database migration when the service starts up. This ensures that database is always at latest compatible state before performing operations.
 
-### Pre-requisites
+#### I. Pre-requisites
 - .NET Core 3.0+ SDK
 - SQL Server or Azure SQL Database
 
-### Prepare your database
+#### II. Prepare your database
 
 Deploy a sqlserver on container or use your preferred instance.
 
@@ -12,7 +12,7 @@ Deploy a sqlserver on container or use your preferred instance.
 docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 ```
 
-### Run migration from web app
+#### III. Run migration from web app
 
 1. Create new web app
 
@@ -59,6 +59,6 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 	dotnet run --debug
 	```
 
-### Found bugs?
+#### IV. Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
