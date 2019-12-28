@@ -29,11 +29,15 @@ When you run `yuniql run` the first time, it inspects the target database and cr
 
 | CLI Commad | Description |
 | --- | --- |
-| `yuniql run -a` | Uses connection string from env variable `YUNIQL_CONNECTION_STRING`<br>Auto-create target database<br>Runs migration |
+| `yuniql run -a` | Runs migration using connection string from environment variable `YUNIQL_CONNECTION_STRING`<br>Auto-create target database if not exists|
 | `yuniql run -c "<connectiong-string>"`| Runs migration using the specified connection string|
 | `yuniql run -p c:\temp\demo` | Runs migration from target directory |
-| `yuniql run -t v1.05` | Runs migration only upto the version `v1.05` skipping `v1.06` or later|
+| `yuniql run -t v1.05` | Runs migration only up to the version `v1.05` skipping `v1.06` or later|
 | `yuniql run -k "Token1=TokenValue1,Token2=TokenValue2"`| Replace each tokens in each script file. This is very helful when you have environment specific sql-statements such as cross-server queries where database names are suffixed by the environment.|
+| `yuniql run --delimiter ";"` | Runs migration using `;` as CSV file delimiter |
+| `yuniql run --platform "postgresql"` | Runs migration in PostgreSql database.|
+| `yuniql run --plugins-path "c:\temp\.plugins"` | Runs migration with plugins located in the path specified |
+| `yuniql run --debug` | Runs migration with `DEBUG` tracing enabled|
 
 #### yuniql verify
 
