@@ -22,8 +22,6 @@ When you run `yuniql init`, a baseline directory structure will be created autom
 #### `yuniql vnext`
 When you run `yuniql vnext`, it identifies the latest version locally and increment the minor version with the format `v{major}.{minor}`. The command just helps reduce human errors but you can also create any version in the same format manually. 
 
-There are also advanced options such as `yuniql vnext -M` that increments major version and `yuniql vnext -f initialize_tables.sql` that creates a template file in the created version directory.
-
 | `yuniql vnext` CLI Arguments |
 | :--- |
 |`-m`<br>`--minor`<br>Default option. Increments major version by creating `vx.xx+1` folder|
