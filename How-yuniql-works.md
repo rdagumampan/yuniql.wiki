@@ -6,15 +6,18 @@ YUNIQL organizes your version as directories and script files as plain `.sql` fi
 
 #### yuniql init
 When you run `yuniql init`, a baseline directory structure will be created automatically: 
-- *_init*: Initialization scripts. Executed once. This is called the first time you do `yuniql run`
-- *_pre*: Pre migration scripts. Executed every time before any version. 
-- *v0.00*: Baseline scripts. Executed once. This is called when you do `yuniql run`.
-- *_draft*: Scripts in progress. Scripts that you are currently working and have not moved to specific version directory yet. Executed every time after the latest version.
-- *_post*: Post migration scripts. Executed every time and always the last batch to run.
-- *_erase*: Database cleanup scripts. Executed once only when you do `yuniql erase`.
-- *Dockerfile*: A template docker file to run your migration with a base docker container with `yuniql` installed.
-- *README.md*: A template README file.
-- *.gitignore*: A template git ignore file to skip yuniql.exe from being committed.
+
+| Directory / File | Usage Description | Execution |
+| --- | --- | --- |
+| *_init* | Initialization scripts. This is called the first time you do `yuniql run`|Executed once. |
+| *_pre* | Pre migration scripts. Executed every time before any version. | Every migration run |
+| *v0.00* | Baseline scripts. Executed once. This is called when you do `yuniql run`. |
+| *_draft* | Scripts in progress. Scripts that you are currently working and have not moved to specific version directory yet. Executed every time after the latest version. | Every migration run |
+| *_post* | Post migration scripts. Executed every time and always the last batch to run. | Every migration run |
+| *_erase* | Database cleanup scripts. Executed once only when you do `yuniql erase`. | Executed on demand |
+| *Dockerfile | A template docker file to run your migration with a base docker container with `yuniql` installed.| |
+| *README.md | A template README file.| |
+| *.gitignore| A template git ignore file to skip yuniql.exe from being committed.| |
 
 #### yuniql vnext
 When you run `yuniql vnext`, it identifies the latest version locally and increment the minor version with the format `v{major}.{minor}`. The command just helps reduce human errors but you can also create any version in the same format manually. 
