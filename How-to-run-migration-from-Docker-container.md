@@ -1,6 +1,10 @@
 Run your database migration thru a docker container. This is specially helpful on linux environments and CI/CD pipelines running on Linux Agents as it facilitates your migration without having to worry any local installations or runtime dependencies. 
 
-## Prepare database migration project
+#### I. Pre-requisites
+- Docker Client
+- SQL Server or Azure SQL Database
+ 
+#### II. Prepare database migration project
 
 1. Download the [latest yuniql build for windows](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-latest-win-x64.zip) and extract locally.
 
@@ -48,12 +52,12 @@ Run your database migration thru a docker container. This is specially helpful o
 
 6. Commit your project into git and use it as input in creating CI/CD pipelines.
 
-## Setup Azure DevOps Pipelines
+#### III. Setup Azure DevOps Pipelines
 The following pipelines runs `visiph-db` project under `sqlserver-samples` into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db). You may clone the repo to test the pipelines.
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-03.png">
 
-### Agent task: docker build
+##### Agent task: docker build
 ```yaml
 steps:
 - task: Docker@2
@@ -66,7 +70,7 @@ steps:
 ```
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-01.png">
 
-### Agent task: docker run
+##### Agent task: docker run
 
 ```yaml
 variables:
@@ -83,11 +87,11 @@ steps:
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-02.png">
 
-#### How does this works?
+#### IV. How does this works?
 When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
 
 >NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts esp for cloud-based databases.
 
-#### Found bugs?
+#### V. Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
