@@ -1,4 +1,4 @@
-YUNIQL organizes your version as directories and script files as plain `.sql` files. Scripts are executed in the same order as they are listed by your OS. The most typical CLI work flow would be:
+Yuniql organizes your version as directories and scripts as plain `.sql` files. Scripts are executed in the same order as they are listed by your OS. The most typical CLI-based work flow would be:
 - `yuniql init`
 - `yuniql vnext`
 - `yuniql run`
