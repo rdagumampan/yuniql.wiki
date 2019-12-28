@@ -1,40 +1,63 @@
 Yuniql on ASP.NET Core allows you to run database migration when the service starts up. This ensures that database is always at latest compatible state before performing operations.
 
-### Setup migration in ASP.NET Core
+### Pre-requisites
+- .NET Core 3.0+ SDK
+- SQL Server or Azure SQL Database
 
-```csharp
-public class Startup
-{	
-	public void ConfigureServices(IServiceCollection services)
-	{
-	}
+### Prepare your database
 
-	public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
-	{
-		if (env.IsDevelopment())
-		{
-			app.UseDeveloperExceptionPage();
-		}
+Deploy a sqlserver on container or use your preferred instance.
 
-		var configuration = new YuniqlConfiguration
-		{
-			WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
-			ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
-			AutoCreateDatabase = true
-		};
-		app.UseYuniql(traceService, configuration);
-
-		app.UseRouting();
-		app.UseEndpoints(endpoints =>
-		{
-			endpoints.MapGet("/", async context =>
-			{
-				await context.Response.WriteAsync("Hello World!");
-			});
-		});
-	}
-}
+```console
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 ```
+
+### Run migration from web app
+
+1. Create new web app
+
+	```csharp
+	dotnet --version
+	3.0.100
+
+	dotnet new web -o aspnetcore-sample
+	cd aspnetcore-sample
+	```
+
+2. Add `Yuniql.AspNetCore`
+
+	```csharp
+	dotnet add package Yuniql.AspNetCore
+	dotnet build
+	```
+
+3. Copy this sample sqldb project into root directory
+
+![](https://github.com/rdagumampan/yuniql/blob/master/assets/wiki-sample-aspnetcore-01.png)
+
+4. Add codes to `Configure` method of `Startup.cs`
+
+	```csharp
+	using Yuniql.AspNetCore;
+	using System.IO;
+	```
+	
+	```csharp
+	var configuration = new YuniqlConfiguration
+	{
+		WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
+		ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
+		AutoCreateDatabase = true
+	};
+	app.UseYuniql(configuration);
+	```
+
+4. Test run
+
+	```csharp
+	dotnet build
+	dotnet run --debug
+	```
 
 ### Found bugs?
 
