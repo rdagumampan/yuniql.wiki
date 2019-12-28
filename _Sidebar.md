@@ -1,4 +1,4 @@
-## Getting started
+## [[Home]]
 
 * [Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
 * [Migrate via ASP.NET Core](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
