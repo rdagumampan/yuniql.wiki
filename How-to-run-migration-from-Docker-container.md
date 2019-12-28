@@ -48,7 +48,7 @@ Run your database migration thru a docker container. This is specially helpful o
 
 6. Commit your project into git and use it as input in creating CI/CD pipelines.
 
-## Setup an Azure DevOps Pipelines
+## Setup Azure DevOps Pipelines
 The following pipelines runs `visiph-db` project under `sqlserver-samples` into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db). You may clone the repo to test the pipelines.
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-03.png">
