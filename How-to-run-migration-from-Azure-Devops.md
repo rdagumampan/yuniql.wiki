@@ -2,11 +2,12 @@ Run your database migration from Azure DevOps Pipelines. The tasks downloads pac
 1. Use YUNIQL CLI
 2. Run YUNIQL CLI
 
+### Pre-requisites
+- Windows-based Agents
+- SQL Server or Azure SQL Database
+
 ### Azure DevOps Pipelines (YAML)
 This sample uses a SqlServer Database project available in GitHub and deploy the database into an Azure SQL Database. See https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db.
-
-#### Pre-requisites
-- Windows-based Agents
 
 ``` yaml
 trigger:
