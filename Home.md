@@ -1,6 +1,6 @@
 >Our WIKI serve as documentation for using Yuniql. If you find outdated content, inaccurate piece or would like us to create a topic or tutorial, please let us know by [creating an issue](https://github.com/rdagumampan/yuniql/issues/new).
 
-Yuniql is a schema versioning and database migration engine for SQL Server and others. Yuniql creates and end-to-end database devops tool chain. From schema versioning, fresh database provisioning and continuous delivery pipeline tasks. Here are key reasons to try out Yuniql as part of our DevOps stack.
+Yuniql is a schema versioning and database migration engine for SQL Server and others. Yuniql creates an end-to-end database devops tool chain. From schema versioning, fresh database provisioning and continuous delivery pipeline tasks. Here are key reasons to try out Yuniql as part of our DevOps stack.
 
 ### Why yuniql?
 - **It's raw SQL.** Yuniql follows database-first approach to version your database. Versions are normal directories or folders. Scripts are series of plain old .sql files. You just need basic knowledge of SQL to get started.
