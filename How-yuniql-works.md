@@ -27,17 +27,17 @@ There are also advanced options such as `yuniql vnext -M` that increments major 
 #### yuniql run
 When you run `yuniql run` the first time, it inspects the target database and creates required table to track the versions. All script files in `_init` directory will be executed. The order of execution is as follows `_init`,`_pre`,`vx.xx`,`_draft`,`_post`. Several variations on how we can run migration are listed below.
 
-| CLI Commad | Description |
-| --- | --- |
-| `yuniql run -a` | Runs migration using connection string from environment variable `YUNIQL_CONNECTION_STRING`<br>Auto-create target database if not exists|
-| `yuniql run -c "<connectiong-string>"`| Runs migration using the specified connection string|
-| `yuniql run -p c:\temp\demo` | Runs migration from target directory |
-| `yuniql run -t v1.05` | Runs migration only up to the version `v1.05` skipping `v1.06` or later|
-| `yuniql run -k "Token1=TokenValue1,Token2=TokenValue2"`| Replace each tokens in each script file. This is very helful when you have environment specific sql-statements such as cross-server queries where database names are suffixed by the environment.|
-| `yuniql run --delimiter ";"` | Runs migration using `;` as CSV file delimiter |
-| `yuniql run --platform "postgresql"` | Runs migration in PostgreSql database.|
-| `yuniql run --plugins-path "c:\temp\.plugins"` | Runs migration with plugins located in the path specified |
-| `yuniql run --debug` | Runs migration with `DEBUG` tracing enabled|
+| `yuniql run` CLI Arguments |
+| :--- |
+| `-a`<br>`--auto-create-db`<br>Runs migration using connection string from environment variable `YUNIQL_CONNECTION_STRING`<br>Auto-create target database if not exists|
+| `-c "<value>"`<br>`--connection-string "<value>"`<br>Runs migration using the specified connection string|
+| `-p c:\temp\demo`<br>`--path c:\temp\demo`<br>Runs migration from target directory |
+| `-t v1.05`<br>`--target-version v1.05`<br>Runs migration only up to the version `v1.05` skipping `v1.06` or later|
+| `-k "<key>=<value>,<key>=<value>"`<br>`--token "<key>=<value>,<key>=<value>"`<br>Replace each tokens in each script file. This is very helful when you have environment specific sql-statements such as cross-server queries where database names are suffixed by the environment.|
+| `--delimiter ";"`<br>Runs migration using `;` as CSV file delimiter |
+| `-d`<br>`--debug`<br>Runs migration with `DEBUG` tracing enabled|
+| `--platform "postgresql"`<br>Runs migration in PostgreSql database.|
+| `--plugins-path "c:\temp\.plugins"`<br>Runs migration with plugins located in the path specified |
 
 #### yuniql verify
 
