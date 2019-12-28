@@ -3,7 +3,7 @@ Run your database migration from Azure DevOps Pipelines. The tasks downloads pac
 2. Run YUNIQL CLI
 
 ### Pre-requisites
-- Windows-based Agents
+- Windows-based Azure DevOps Agents
 - SQL Server or Azure SQL Database
 
 ### Azure DevOps Pipelines (YAML)
