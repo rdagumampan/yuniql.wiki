@@ -53,7 +53,7 @@ The following pipelines runs `visiph-db` project under `sqlserver-samples` into 
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-03.png">
 
-### Agent task: Docker build
+### Agent task: docker build
 ```yaml
 steps:
 - task: Docker@2
@@ -66,7 +66,7 @@ steps:
 ```
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-01.png">
 
-### Agent task: Docker run
+### Agent task: docker run
 
 ```yaml
 variables:
