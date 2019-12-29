@@ -92,6 +92,35 @@ When you call `docker build`, we pull the base image containing the nightly buil
 
 >NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts esp for cloud-based databases.
 
-#### V. Found bugs?
+#### V. Private Container Registry
+
+If your company policy disallow pulling images DockerHub, you may build the image internally by cloning the GitHub repo and building docker images locally. The docker files are multi-staged. Please refer to `dockerfile.multi-stage-linux-x64` and `dockerfile.multi-stage-win-x64`.
+
+1. Build images and push to your preferred registry
+```bash
+docker build -t yuniql -f dockerfile.multi-stage-linux-x64 .
+docker tag yuniql:latest rdagumampan/yuniql:linux-x64-latest
+
+docker login -u="%DOCKERHUB_USERNAME%" -p="%DOCKERHUB_PASSWORD%"
+docker push yuniql:linux-x64-latest
+```
+
+```bash
+docker build -t yuniql -f dockerfile.multi-stage-win-x64 .
+docker tag yuniql:latest rdagumampan/yuniql:win-x64-latest
+
+docker login -u="%DOCKERHUB_USERNAME%" -p="%DOCKERHUB_PASSWORD%"
+docker push yuniql:win-x64-latest
+```
+
+2. Modify the Docker file of your database project
+
+```dockerfile
+#FROM rdagumampan/yuniql:linux-x64-latest
+FROM <your-internal-repository>/yuniql:linux-x64-latest
+COPY . ./db
+```
+
+#### VI. Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
