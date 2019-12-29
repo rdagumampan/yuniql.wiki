@@ -16,58 +16,6 @@ Yuniql is a schema versioning and database migration engine for SQL Server and o
 
 *** planned or being evaluated/developer/tested
 
----
-### Quickstart with **`yuniql`**
-
-1. Clone sample project
-	```bash
-	git clone https://github.com/rdagumampan/yuniql c:\temp\yuniql
-	cd c:\temp\yuniql\sqlserver-samples\visitph-db
-	```
-
-2. Download latest `yuniql` build<br>
-
-	```bash
-	powershell Invoke-WebRequest -Uri https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip -OutFile  "c:\temp\yuniql\yuniql-win-x64-latest.zip"
-	powershell Expand-Archive "c:\temp\yuniql\yuniql-win-x64-latest.zip" -DestinationPath "c:\temp\yuniql\sqlserver-samples\visitph-db"
-	```
-	>`Expand-Archive` requires at least powershell v5.0+ running on your machine. You may also [download manually here](https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip) and extract to desired directory.
-
-3. Set default connection string to target database<br>
-	- Using an sql account<br>
-	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
-	- Using trusted connection<br>
-	`Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
-
-	```bash
-	SETX YUNIQL_CONNECTION_STRING "Server=.\;Database=VisitorDB;Trusted_Connection=True;"
-	```
-
-4. Run migration<br>
-The following commands `yuniql` to discover the project directory, creates the target database if it doesn't exist and runs all migration steps in the order they are listed. These includes `.sql` files, directories, subdirectories, and csv files. Tokens are also replaced via `-k` parameters.
-	```bash
-	yuniql run -a -k "VwColumnPrefix1=Vw1,VwColumnPrefix2=Vw2,VwColumnPrefix3=Vw3,VwColumnPrefix4=Vw4"
-	yuniql info
-
-	Version         Created                         CreatedBy
-	v0.00           2019-11-03T16:29:36.0130000     DESKTOP-ULR8GDO\rdagumampan
-	v1.00           2019-11-03T16:29:36.0600000     DESKTOP-ULR8GDO\rdagumampan
-	v1.01           2019-11-03T16:29:36.1130000     DESKTOP-ULR8GDO\rdagumampan
-	```
-
-5. Verify results<br>
-Query tables with SSMS or your preferred SQL client
-	```sql
-	//SELECT * FROM [dbo].[Visitor]
-	VisitorID   FirstName   LastName    Address  Email
-	----------- ----------- ----------- ------------------------------------------
-	1000        Jack        Poole       Manila   jack.poole@never-exists.com
-	1001        Diana       Churchill   Makati   diana.churchill@never-exists.com
-	1002        Rebecca     Lyman       Rizal    rebecca.lyman@never-exists.com
-	1003        Sam         Macdonald   Batangas sam.macdonald@never-exists.com
-	1004        Matt        Paige       Laguna   matt.paige@never-exists.com
-	```
----	
 ### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
