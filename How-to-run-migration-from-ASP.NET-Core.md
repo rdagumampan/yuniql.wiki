@@ -39,7 +39,6 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 
 	```csharp
 	using Yuniql.AspNetCore;
-	using System.IO;
 	```
 	
 	```csharp
@@ -50,6 +49,17 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 		AutoCreateDatabase = true
 	};
 	app.UseYuniql(configuration);
+
+	//optional configuration for more advanced features
+	//TargetVersion ="v1.00",
+	//Tokens = new List<KeyValuePair<string, string>> {
+	//    new KeyValuePair<string, string>("VwColumnPrefix1","Vw1"),
+	//    new KeyValuePair<string, string>("VwColumnPrefix2","Vw2"),
+	//    new KeyValuePair<string, string>("VwColumnPrefix3","Vw3"),
+	//    new KeyValuePair<string, string>("VwColumnPrefix4","Vw4")
+	//},
+	//Delimiter = ",",
+	//DebugTraceMode = true
 	```
 
 4. Test run
