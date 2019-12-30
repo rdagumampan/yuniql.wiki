@@ -1,5 +1,12 @@
 Run your database migration thru a docker container. This is specially helpful on linux environments and CI/CD pipelines running on Linux Agents as it facilitates your migration without having to worry any local installations or runtime dependencies. 
 
+**How does this works?**
+
+When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
+
+>NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts esp for cloud-based databases.
+
+
 #### I. Pre-requisites
 - Docker Client
 - SQL Server or Azure SQL Database
@@ -87,12 +94,7 @@ steps:
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-02.png">
 
-#### IV. How does this works?
-When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
-
->NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts esp for cloud-based databases.
-
-#### V. Private Container Registry
+#### IV. Private Container Registry
 
 If your company policy disallow pulling images DockerHub, you may build the image internally by cloning the GitHub repo and building docker images locally. The docker files are multi-staged. Please refer to `dockerfile.multi-stage-linux-x64` and `dockerfile.multi-stage-win-x64`.
 
@@ -121,6 +123,6 @@ FROM <your-internal-repository>/yuniql:linux-x64-latest
 COPY . ./db
 ```
 
-#### VI. Found bugs?
+#### V. Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
