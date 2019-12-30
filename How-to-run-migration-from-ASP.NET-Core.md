@@ -1,4 +1,4 @@
-Yuniql on ASP.NET Core allows you to run database migration when the ASP.NET host service starts up. This ensures that database is always at latest compatible state before operating the service.
+Run your database migration when the ASP.NET host service starts up. This ensures that database is always at latest compatible state before operating the service. This is made using `Yuniql.AspNetCore` nuget package.
 
 #### I. Pre-requisites
 - .NET Core 3.0+ SDK
