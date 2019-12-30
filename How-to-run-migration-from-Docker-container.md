@@ -2,10 +2,13 @@ Run your database migration thru a docker container. This is specially helpful o
 
 **How does this works?**
 
-When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` is executed internally on your migration directory.
+When you run `yuniql init` command, a baseline directory structure will be created automatically. This includes a ready-to-use Dockerfile.
 
->NOTE: The container must have access to the target database. You may need to configure a firewall rule to accept login requests from the container hosts esp for cloud-based databases.
+<img src="https://github.com/rdagumampan/yuniql/blob/master/assets/wiki-sample-sqlserverdb-01.png" width=700>
 
+When you call `docker build`, we pull the base image containing the nightly build of `yuniql` and all of your local structure is copied into the image. When you call `docker run`, `yuniql run` it executes the migration inside the container and targets your desired server.
+
+>NOTE: The container must have access to the target database and server. You may need to configure a firewall rule to accept login requests from the container hosts especially for cloud-based databases.
 
 #### I. Pre-requisites
 - Docker Client
