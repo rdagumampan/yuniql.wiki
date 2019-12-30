@@ -2,5 +2,7 @@ yuniql is verfied to work on these database platforms. Other versions may as wel
 
 * SQL Server 2017+
 * Azure SQL Database
-* PostgreSQL v9.6+
+
+Currently stabilizing platform tests
+* PostgreSQL v5.7+
 * MySQL v5.7+
