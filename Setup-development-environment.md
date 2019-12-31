@@ -10,7 +10,7 @@ Yuniql solution structure is divided into four parts: Yuniql CLI, Platform Tests
 #### Prerequisites
 * [.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
 * [VS Code / Visual Studio 2019](https://code.visualstudio.com/download)
-* [Docker Desktop](https://www.docker.com/products/docker-desktop)
+* [Docker Desktop](https://www.docker.com/products/docker-desktop), its much easier to run platform tests with containerized databases! :)
 
 #### Building the code
 
