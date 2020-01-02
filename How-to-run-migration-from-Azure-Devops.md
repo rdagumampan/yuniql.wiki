@@ -2,11 +2,11 @@ Run your database migration from Azure DevOps Pipelines. The tasks downloads pac
 1. Use YUNIQL CLI
 2. Run YUNIQL CLI
 
-#### I. Pre-requisites
+## Pre-requisites
 - Windows-based Azure DevOps Agents
 - SQL Server or Azure SQL Database
 
-#### II. Azure DevOps Pipelines (YAML)
+## Azure DevOps Pipelines (YAML)
 This sample uses a SqlServer Database project available in GitHub and deploy the database into an Azure SQL Database. See https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db.
 
 ``` yaml
@@ -30,15 +30,15 @@ steps:
     additionalArguments: '--debug'
 ```
 
-#### III. Azure DevOps Pipelines (Classic)
-##### 1. Use YUNIQL CLI Task
+## Azure DevOps Pipelines (Classic)
+### Use YUNIQL CLI Task
 
 ![](https://rdagumampan.gallerycdn.vsassets.io/extensions/rdagumampan/yuniql-azdevops-extensions/0.56.0/1576914414829/images/screenshot-01.png)
 
 This download and installs the yuniql-cli.
 * `version`: The version of Yuniql CLI. If omitted, the latest version of yuniql-cli is installed. Visit the [releases](https://github.com/rdagumampan/yuniql/releases) to get an appropriate version. 
 
-##### 2. Run YUNIQL CLI Task
+### Run YUNIQL CLI Task
 
 ![](https://rdagumampan.gallerycdn.vsassets.io/extensions/rdagumampan/yuniql-azdevops-extensions/0.56.0/1576914414829/images/screenshot-02.png)
 
@@ -52,6 +52,6 @@ This runs database migration with yuniql-cli.
 * `tokenKeyValuePair`: Token key/value pairs for token replacement.
 * `additionalArguments`: Additional CLI arguments
 
-#### IV. Found bugs?
+## Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
