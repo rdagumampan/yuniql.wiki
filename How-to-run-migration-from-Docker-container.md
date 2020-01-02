@@ -10,11 +10,11 @@ When you call `docker build`, we pull the base image containing the nightly buil
 
 >NOTE: The container must have access to the target database and server. You may need to configure a firewall rule to accept login requests from the container hosts especially for cloud-based databases.
 
-#### I. Pre-requisites
+## Pre-requisites
 - Docker Client
 - SQL Server or Azure SQL Database
  
-#### II. Prepare database migration project
+## Prepare database migration project
 
 1. Download the [latest yuniql build for windows](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-latest-win-x64.zip) and extract locally.
 
@@ -62,12 +62,12 @@ When you call `docker build`, we pull the base image containing the nightly buil
 
 6. Commit your project into git and use it as input in creating CI/CD pipelines.
 
-#### III. Setup Azure DevOps Pipelines
+## Setup Azure DevOps Pipelines
 The following pipelines runs `visiph-db` project under `sqlserver-samples` into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db). You may clone the repo to test the pipelines.
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-03.png">
 
-##### Agent task: docker build
+### Agent task: docker build
 ```yaml
 steps:
 - task: Docker@2
@@ -80,7 +80,7 @@ steps:
 ```
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-01.png">
 
-##### Agent task: docker run
+### Agent task: docker run
 
 ```yaml
 variables:
@@ -97,7 +97,7 @@ steps:
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-02.png">
 
-#### IV. Private Container Registry
+## Private Container Registry
 
 If your company policy disallow pulling images DockerHub, you may build the image internally by cloning the GitHub repo and building docker images locally. The docker files are multi-staged. Please refer to `dockerfile.multi-stage-linux-x64` and `dockerfile.multi-stage-win-x64`.
 
@@ -126,6 +126,6 @@ FROM <your-internal-repository>/yuniql:linux-x64-latest
 COPY . ./db
 ```
 
-#### V. Found bugs?
+### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
