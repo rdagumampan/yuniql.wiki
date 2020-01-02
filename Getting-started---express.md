@@ -1,4 +1,4 @@
-This an express guide to using yuniql. We will use a ready-to-run database project and deploy to a local SQLServer Server instance. Run the commands line by line via Command Prompt (CMD).
+This an express guide to using `yuniql-cli`. We will use a ready-to-run `yuniql` database project and deploy to a local SQLServer Server instance. Run the commands *line by line* via Command Prompt (CMD).
 
 Download `yuniql`
 ```bash
