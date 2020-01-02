@@ -1,4 +1,6 @@
-This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server and store your version in a git repository. It demonstrates all the major features of yuniql. For simplicity, we assume you have a Docker service running but you may choose any local/remote instance. Estimated completion time: 10 mins.
+This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server and store your version in a git repository. It demonstrates all the major features of yuniql. For simplicity, we assume you have a Docker service running but you may choose any local/remote instance.
+
+Run these commands line by line via Command Prompt (CMD). Estimated completion time: 10 mins.
 
 ## Pre-requisites
 - SQL Server or Azure SQL Database
@@ -19,12 +21,12 @@ Skip this if your prefer to use a local or remote server instance.
 	<dynamic-container-id>  mcr.microsoft.com/mssql/server:2017-latest   0.0.0.0:1400->1433/tcp
 	```
 
-2. Configure your connection string
-	- Using an sql account in the running containier<br>
+2. Set your db connection string in environment variable. This demo uses SQL Server on Docker container. For more connection string samples, visit https://www.connectionstrings.com/sql-server/
+	- If you use an sql account in the running containier<br>
 	`Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>`
-	- Using an sql account in local or remote instance<br>
+	- If you use an sql account in local or remote instance<br>
 	`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
-	- Using trusted connection<br>
+	- If you use a trusted connection<br>
 	`Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
 
 	```bash
