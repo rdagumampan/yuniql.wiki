@@ -1,6 +1,10 @@
 This 10-step tutorial shows you how to deploy your first sql-based migration into an sql server and store your version in a git repository. It demonstrates all the major features of yuniql. For simplicity, we assume you have a Docker service running but you may choose any local/remote instance. Estimated completion time: 10 mins.
 
-#### I. Prepare your environment
+## Pre-requisites
+- SQL Server or Azure SQL Database
+- Docker (only if your SqlServer on Linux container)
+
+## Prepare your environment
 
 1. Deploy a sql server linux container<br>
 Skip this if your prefer to use a local or remote server instance.
@@ -27,7 +31,7 @@ Skip this if your prefer to use a local or remote server instance.
 	SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>" 
 	```
 
-#### II. Run your first migration
+## Run your first migration
 
 1. Download yuniql
 
@@ -150,6 +154,6 @@ You may use any other git provider and replace the `.git` folder.
 	```
 	>NOTE: For simplicity I use HTTPS mode in setting git repo. If you use SSH, you need to download and configure your keys.
 
-#### III. Found bugs?
+## Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
