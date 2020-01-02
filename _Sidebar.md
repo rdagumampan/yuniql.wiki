@@ -16,7 +16,7 @@
 	* [`yuniql info`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-info)	
 	* [`yuniql erase`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-erase)	
 * [Token replacement](https://github.com/rdagumampan/yuniql/wiki/How-to-apply-token-replacement)
-* [Bulk import CSV data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-import-data-during-migration)
+* [Bulk import csv data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-import-data-during-migration)
 * [Supported databases](https://github.com/rdagumampan/yuniql/wiki/Supported-database-platforms)
 * [Environment variables](https://github.com/rdagumampan/yuniql/wiki/Environment-variables)
 * [Known issues](https://github.com/rdagumampan/yuniql/wiki/Known-issues)
