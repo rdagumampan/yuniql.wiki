@@ -12,7 +12,7 @@ Deploy an SQL Server on container or use your preferred instance.
 docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 ```
 
-## Run migration from web app
+## Run migration from .NET Core web app
 
 1. Create new web app
 
