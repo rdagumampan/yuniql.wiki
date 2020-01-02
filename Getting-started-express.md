@@ -18,7 +18,7 @@ powershell Expand-Archive "c:\temp\hello-yuniql.zip" -DestinationPath "c:\temp\h
 Inspect samples directory structure
 
 ```bash
-cd temp\hello-yuniql
+cd c:\temp\hello-yuniql
 dir /O:N
 
 10/21/2019  22:41    <DIR>          _draft
