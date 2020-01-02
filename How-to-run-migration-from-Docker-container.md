@@ -126,6 +126,6 @@ FROM <your-internal-repository>/yuniql:linux-x64-latest
 COPY . ./db
 ```
 
-### Found bugs?
+## Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
