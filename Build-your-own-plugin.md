@@ -5,6 +5,7 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 - VSCode / VS 2019
 
 ## Build your plugin
+The following steps shows how support MySql plugin was built from a new dotnet class library and how to run the platform tests to target this plugin.
 
 1. Create a new project
 
@@ -81,9 +82,9 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 
 	```console
 	cd yuniql-plugins\mysql\src
-	dotnet publish -c release -r win-x64
+	dotnet publish -c release -r win-x64 -o ".plugins\mysql"
 
-	SETX YUNIQL_PLUGINS "C:\play\yuniql\yuniql-plugins\mysql\src\bin\Release\netcoreapp3.0\win-x64\publish"
+	SETX YUNIQL_PLUGINS "C:\play\yuniql\yuniql-plugins\mysql\.plugins\mysql"
 	SETX YUNIQL_TEST_TARGET_PLATFORM "mysql"
 	SETX YUNIQL_TEST_CONNECTION_STRING "Server=localhost;Port=3306;Database=yuniqldb;Uid=root;Pwd=app;"
 	```
