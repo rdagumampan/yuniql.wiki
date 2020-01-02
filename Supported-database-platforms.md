@@ -1,4 +1,4 @@
-yuniql is verfied to work on these database platforms. Other versions may as well but there not covered by automated platform tests.
+yuniql is verfied to work on these database platforms. Other versions may work as well but have not fully covered by automated platform tests.
 
 * SQL Server 2017+
 * Azure SQL Database
@@ -6,3 +6,7 @@ yuniql is verfied to work on these database platforms. Other versions may as wel
 Currently stabilizing platform tests
 * PostgreSQL v5.7+
 * MySQL v5.7+
+
+### Found bugs?
+
+Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
