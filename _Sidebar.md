@@ -1,7 +1,7 @@
 ## [[Home]]
 
-* [Get started (express!)](https://github.com/rdagumampan/yuniql/wiki/Getting-started-express)
-* [Get started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
+* [Get started](https://github.com/rdagumampan/yuniql/wiki/Getting-started-(simplified))
+* [Get started (expanded)](https://github.com/rdagumampan/yuniql/wiki/Getting-started-(expanded))
 * [Migrate via ASP.NET Core](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
 * [Migrate via Azure Devops](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
 * [Migrate via Docker](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
