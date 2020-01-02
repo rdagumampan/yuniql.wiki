@@ -1,7 +1,33 @@
-For simplicity, we assume you have a Docker service running but you may choose any local/remote instance.
-Run these commands line by line via Command Prompt (CMD).
+This an express guide to using yuniql. We will use a ready-to-use database project and run migrations to your local target SQLServer Server instance. Run the commands line by line via Command Prompt (CMD).
 
-#### Download sample project
+### Prepare environment
+
+Deploy a sql server linux container. Skip this if your prefer to use a local or remote server instance.
+
+```bash
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=<YourStrong@Passw0rd\>" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+docker ps
+
+CONTAINER ID            IMAGE                                        PORTS                 
+<dynamic-container-id>  mcr.microsoft.com/mssql/server:2017-latest   0.0.0.0:1400->1433/tcp
+```
+Set your connection string environment variable
+
+```bash
+SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>"
+```
+
+### Deploy migrations
+
+Download yuniql
+
+```bash
+powershell Invoke-WebRequest -Uri https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip -OutFile  "c:\temp\yuniql\yuniql-win-x64-latest.zip"
+powershell Expand-Archive "c:\temp\yuniql\yuniql-win-x64-latest.zip" -DestinationPath "c:\temp\yuniql\sqlserver-samples\visitph-db"
+```
+>`Expand-Archive` requires at least powershell v5.0+ running on your machine. You may also [download manually here](https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip) and extract to desired directory.
+
+Download samples
 
 ```bash
 powershell Invoke-WebRequest -Uri https://github.com/rdagumampan/yuniql/releases/download/latest/sqlserver-sample.zip -OutFile  "c:\temp\hello-yuniql.zip"
@@ -9,7 +35,7 @@ powershell Expand-Archive "c:\temp\hello-yuniql.zip" -DestinationPath "c:\temp\h
 ```
 >`Expand-Archive` requires at least powershell v5.0+ running on your machine. You may also [download manually here](https://github.com/rdagumampan/yuniql/releases/download/latest/sqlserver-sample.zip) and extract to desired directory.
 
-#### Inspect directory structure
+Inspect samples directory structure
 
 ```bash
 cd temp\hello-yuniql
@@ -28,20 +54,14 @@ dir /O:N
 10/21/2019  22:41                   .gitignore
 ```
 
-#### Set your connection string environment variable
-
-```bash
-SETX YUNIQL_CONNECTION_STRING "<your-connection-string>" 
-```
-
-#### Run migration
+Run migration
 
 ```bash
 yuniql run -a
 yuniql info
 ```
 
-#### Verify results
+### Verify results
 
 ```sql
 //SELECT * FROM [dbo].[Visitor]
@@ -57,6 +77,6 @@ VisitorID   FirstName   LastName    Address  Email
 <br>
 <img align="center" src="https://github.com/rdagumampan/yuniql/raw/master/assets/visitordb-screensot-ssms.png" width="700">
 
-## Found bugs?
+### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
