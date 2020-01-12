@@ -4,15 +4,14 @@ Run these commands line by line via Command Prompt (CMD). Estimated completion t
 
 ## Pre-requisites
 - SQL Server or Azure SQL Database
-- Docker (only if your SqlServer on Linux container)
+- Docker (only if you prefer SqlServer on Linux container)
 
 ## Prepare your environment
 
-#### Deploy a sql server linux container<br>
-Skip this if your prefer to use a local or remote server instance.
+#### Deploy a sql server linux container
 
 ```bash
-docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=<YourStrong@Passw0rd\>" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 docker ps
 
 CONTAINER ID            IMAGE                                        PORTS                 
@@ -22,13 +21,13 @@ CONTAINER ID            IMAGE                                        PORTS
 #### Prepare connection
 Set your db connection string in environment variable. This demo uses SQL Server on Docker container. For more connection string samples, visit https://www.connectionstrings.com/sql-server/
 - If you use an sql account in the running containier<br>
-`Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>`
+`Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=P@ssw0rd!`
 - If you use an sql account in local or remote instance<br>
 `Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
 - If you use a trusted connection<br>
 `Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
 ```bash
-SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=<YourStrong@Passw0rd\>" 
+SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=P@ssw0rd!" 
 ```
 
 ## Run your first migration
@@ -37,7 +36,7 @@ SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=
 
 ```bash
 powershell Invoke-WebRequest -Uri https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip -OutFile  "c:\temp\yuniql\yuniql-win-x64-latest.zip"
-powershell Expand-Archive "c:\temp\yuniql\yuniql-win-x64-latest.zip" -DestinationPath "c:\temp\yuniql\sqlserver-samples\visitph-db"
+powershell Expand-Archive "c:\temp\yuniql\yuniql-win-x64-latest.zip" -DestinationPath "c:\temp\yuniql\samples\sqlserver-sample"
 ```
 >`Expand-Archive` requires at least powershell v5.0+ running on your machine. You may also [download manually here](https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip) and extract to desired directory.
 
@@ -49,7 +48,7 @@ dir /O:N
 ```
 
 #### Increment major version
-The `vnext -M` creates a new major version with format `v{major}.{minor}`. You can of course create this manually inthe directory!
+The `vnext -M` creates a new major version with format `v{major}.{minor}`. You can of course create this manually in the directory!
 
 ```bash
 yuniql vnext -M
