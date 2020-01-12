@@ -20,12 +20,7 @@ CONTAINER ID            IMAGE                                        PORTS
 
 #### Prepare connection
 Set your db connection string in environment variable. This demo uses SQL Server on Docker container. For more connection string samples, visit https://www.connectionstrings.com/sql-server/
-- If you use an sql account in the running containier<br>
-`Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=P@ssw0rd!`
-- If you use an sql account in local or remote instance<br>
-`Server=<server-instance>,[<port-number>];Database=VisitorDB;User Id=<sql-user-name>;Password=<sql-user-password>`	
-- If you use a trusted connection<br>
-`Server=<server-instance>,[<port-number>];Database=VisitorDB;Trusted_Connection=True;`<br><br>
+
 ```bash
 SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=VisitorDB;User Id=SA;Password=P@ssw0rd!" 
 ```
