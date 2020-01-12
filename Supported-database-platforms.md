@@ -1,4 +1,4 @@
-yuniql is verfied to work on these database platforms. Other versions may work as well but have not fully covered by automated platform tests.
+Yuniql is verfied to work on these database platforms. Other versions may work as well but have not fully covered by automated platform tests.
 
 * SQL Server 2017+
 * Azure SQL Database
