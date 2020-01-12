@@ -7,7 +7,7 @@ Run your database migration from Azure DevOps Pipelines. The tasks downloads pac
 - SQL Server or Azure SQL Database
 
 ## Azure DevOps Pipelines (YAML)
-This sample uses a SqlServer Database project available in GitHub and deploy the database into an Azure SQL Database. See https://github.com/rdagumampan/yuniql/tree/master/sqlserver-samples/visitph-db.
+This sample uses a SqlServer Database project available in GitHub and deploy the database into an Azure SQL Database. See https://github.com/rdagumampan/yuniql/tree/master/samples/sqlserver-sample.
 
 ``` yaml
 trigger:
@@ -25,7 +25,7 @@ steps:
   inputs:
     version: 'latest'
     connectionString: 'Server=tcp:<AZ-SQLSERVER>,1433;Initial Catalog=<AZ-SQLDB>;User ID=<USERID>;Password=<PASSWORD>;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;'
-    workspacePath: '$(Build.SourcesDirectory)\sqlserver-samples\visitph-db'
+    workspacePath: '$(Build.SourcesDirectory)\samples\sqlserver-sample'
     targetPlatform: 'SqlServer'
     additionalArguments: '--debug'
 ```
