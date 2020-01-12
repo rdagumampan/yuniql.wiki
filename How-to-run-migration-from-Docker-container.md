@@ -63,7 +63,7 @@ When you call `docker build`, we pull the base image containing the nightly buil
 6. Commit your project into git and use it as input in creating CI/CD pipelines.
 
 ## Setup Azure DevOps Pipelines
-The following pipelines runs `visiph-db` project under `samples` into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/samples/sqlserver-sample). You may clone the repo to test the pipelines.
+The following pipelines runs `sqlserver-sample` project into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/samples/sqlserver-sample). You may clone the repo to test the pipelines.
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/dockerized-migration-03.png">
 
