@@ -6,7 +6,7 @@
 * [Migrate via Azure Devops](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
 * [Migrate via Docker](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
 * [Version your database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
-* [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
+* [Various ways to intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
 
 ## Digging deeper
 
