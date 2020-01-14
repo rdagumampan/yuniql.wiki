@@ -5,7 +5,6 @@
 * [Migrate via ASP.NET Core](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
 * [Migrate via Azure Devops](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
 * [Migrate via Docker](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
-* [Version your database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
 * [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
 	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-on-net-core-project)
 	* [`dotnet install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-dotnet-3-global-tool)
@@ -24,6 +23,7 @@
 * [Bulk import csv data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-import-data-during-migration)
 * [Supported databases](https://github.com/rdagumampan/yuniql/wiki/Supported-database-platforms)
 * [Environment variables](https://github.com/rdagumampan/yuniql/wiki/Environment-variables)
+* [Version your database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
 * [Known issues](https://github.com/rdagumampan/yuniql/wiki/Known-issues)
 * [Best practices](https://github.com/rdagumampan/yuniql/wiki/Best-practices)
 
