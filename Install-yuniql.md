@@ -1,4 +1,4 @@
-### Download manually
+### Install with powershell
 
 ```console
 powershell Invoke-WebRequest -Uri https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest-full.zip -OutFile  "c:\temp\yuniql-win-x64-latest.zip"
