@@ -45,4 +45,4 @@
 * [Azure DevOps Marketplace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions)
 * [Nuget Packages](https://www.nuget.org/packages?q=Tags%3A%22yuniql%22)
 * [Docker Images](https://hub.docker.com/repository/docker/rdagumampan/yuniql)
-* [Release notes](https://)
+* [Release Notes](https://github.com/rdagumampan/yuniql/wiki/Release-notes)
