@@ -8,7 +8,7 @@
 * [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
 	* [`powershell`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-powershell)
 	* [`choco install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-chocolatey)
-	* [`dotnet install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-net-core-global-tool)
+	* [`dotnet tool`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-net-core-global-tool)
 	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-nuget-package)
 
 ## Digging deeper
