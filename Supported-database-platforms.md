@@ -2,10 +2,10 @@ Yuniql is verfied to work on these database platforms. Other versions may work a
 
 * SQL Server 2017+
 * Azure SQL Database
+* PostgreSql v9.6, v12+
+* MySql v5.7, v8.0+
 
 Currently stabilizing platform tests
-* PostgreSQL v5.7+
-* MySQL v5.7+
 
 ### Found bugs?
 
