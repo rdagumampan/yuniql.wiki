@@ -3,9 +3,13 @@ Master data and lookup tables almost comes natural as part of every database pro
 1. Install Yuniql CLI<br>
 https://github.com/rdagumampan/yuniql/wiki/Install-yuniql.
 
+	```console
+	choco install yuniql --version 0.328.0
+	```
+
 2. Initialize local version
 
-	```bash
+	```console
 	yuniql init
 	yuniql vnext
 	```
@@ -37,7 +41,7 @@ https://github.com/rdagumampan/yuniql/wiki/Install-yuniql.
 
 5. Run migration
 
-	```bash
+	```console
 	yuniql run -a -c "<your-connection-string>"
 	
 	INF   2019-10-22T18:36:08.7621330Z   Executed script file C:\temp\yuniql-nightly\v0.01\setup-tables.sql.
