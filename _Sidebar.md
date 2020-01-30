@@ -6,9 +6,10 @@
 * [Migrate via Azure Devops](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
 * [Migrate via Docker](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
 * [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
-	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-on-net-core-project)
-	* [`dotnet install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-dotnet-3-global-tool)
-	* [`choco install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-choco)
+	* [`powershell`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-powershell)
+	* [`choco install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-chocolatey)
+	* [`dotnet install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-net-core-global-tool)
+	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-nuget-package)
 
 ## Digging deeper
 
