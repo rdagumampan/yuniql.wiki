@@ -5,7 +5,9 @@ Yuniql is verfied to work on these database platforms. Other versions may work a
 * PostgreSql v9.6, v12+
 * MySql v5.7, v8.0+
 
-Currently stabilizing platform tests
+Planned for development:
+* Snowflake Data Warehouse
+* Azure SQL Data Warehouse
 
 ### Found bugs?
 
