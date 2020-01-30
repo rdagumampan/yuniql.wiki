@@ -6,6 +6,7 @@ Yuniql is verfied to work on these database platforms. Other versions may work a
 * MySql v5.7, v8.0+
 
 Planned for development:
+* Amazon Aurora RDS
 * Snowflake Data Warehouse
 * Azure SQL Data Warehouse
 
