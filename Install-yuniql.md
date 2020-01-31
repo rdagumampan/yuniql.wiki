@@ -29,11 +29,13 @@ https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x6
 
 ## Install Nuget Package
 ### Install on ASP.NET Core project
+Use this for .NET Core WebApp and Worker App. Works only for .NET Core 3.0 and later.
 ```console
 dotnet add package Yuniql.AspNetCore
 ```
 
 ### Install on .NET Core project
+Use this for .NET Core Console App. Also usable for WebApp and Worker App but we recommend `Yuniql.AspNetCore` for that. Works only for .NET Core 3.0 and later.
 ```console
 dotnet add package Yuniql.Core
 ```
