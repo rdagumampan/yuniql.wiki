@@ -23,7 +23,8 @@ dotnet tool install -g yuniql
 yuniql version
 ```
 
-### Download from source<br>
+### Download from source
+Download zipped paclage containing `yuniql.exe` file and extract to your workspace directory.
 https://github.com/rdagumampan/yuniql/releases/download/latest/yuniql-cli-win-x64-latest.zip
 
 ## Install Nuget Package
