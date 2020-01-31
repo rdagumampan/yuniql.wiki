@@ -3,6 +3,7 @@ Run your database migration when your ASP.NET Core host service starts up. This 
 ## Pre-requisites
 - .NET Core 3.0+ SDK
 - SQL Server or Azure SQL Database
+- Docker Client
 
 ## Prepare your database
 
@@ -31,35 +32,28 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 	dotnet build
 	```
 
-3. Copy [this sample sqldb](https://github.com/rdagumampan/yuniql/releases/download/latest/sqlserver-sample.zip) project into root directory
+3. Copy sample database into `_db` directory in your project
 
-![](https://github.com/rdagumampan/yuniql/blob/master/assets/wiki-sample-aspnetcore-01.png)
-
-4. Modify the `Configure` method of `Startup.cs`, add these lines
-
-	```csharp
-	using Yuniql.AspNetCore;
+	```console
+	git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-aspnetcore
+	cd c:\temp\yuniql-aspnetcore\samples\basic-sqlserver-sample
 	```
 	
+4. Modify the `Configure` method of `Startup.cs`, add these lines
+	
 	```csharp
-	var configuration = new YuniqlConfiguration
+	using Yuniql.AspNetCore;
+	...
+	...
+
+	//docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+	var traceService = new ConsoleTraceService { IsDebugEnabled = true };
+	app.UseYuniql(traceService, new YuniqlConfiguration
 	{
 		WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
 		ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
 		AutoCreateDatabase = true
-	};
-	app.UseYuniql(configuration);
-
-	//optional configuration for more advanced features
-	//TargetVersion ="v1.00",
-	//Tokens = new List<KeyValuePair<string, string>> {
-	//    new KeyValuePair<string, string>("VwColumnPrefix1","Vw1"),
-	//    new KeyValuePair<string, string>("VwColumnPrefix2","Vw2"),
-	//    new KeyValuePair<string, string>("VwColumnPrefix3","Vw3"),
-	//    new KeyValuePair<string, string>("VwColumnPrefix4","Vw4")
-	//},
-	//Delimiter = ",",
-	//DebugTraceMode = true
+	});
 	```
 
 4. Test run
