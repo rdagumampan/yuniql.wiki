@@ -10,7 +10,7 @@ choco install yuniql --version 0.328.0
 #### Download samples
 ```console
 git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-getstarted
-cd c:\temp\yuniql-getstarted\samples\basic-sqlserver-sample
+cd c:\temp\yuniql-getstarted\samples\sqlserver-all-features-sample
 ```
 
 #### Prepare connection
@@ -23,9 +23,9 @@ SETX YUNIQL_CONNECTION_STRING "Server=.\;Database=helloyuniql;Trusted_Connection
 #### Run migration<br>
 The following commands `yuniql` to discover the project directory, creates the target database if it doesn't exist and runs all migration steps in the order they are listed. These includes `.sql` files, directories, subdirectories, and csv files. Tokens are also replaced via `-k` parameters.
 ```console
-cd c:\temp\yuniql-getstarted\samples\basic-sqlserver-sample
+cd c:\temp\yuniql-getstarted\samples\sqlserver-all-features-sample
 
-yuniql run -a
+yuniql run -a -k "VwColumnPrefix1=Vw1,VwColumnPrefix2=Vw2,VwColumnPrefix3=Vw3,VwColumnPrefix4=Vw4"
 yuniql info
 
 Version         Created                         CreatedBy
