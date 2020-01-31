@@ -8,7 +8,7 @@ choco install yuniql --version 0.328.0
 ```
 
 #### Download samples
-Clone yuniql repo and play with several samples for sqlserver, postgresql, mysql and other platforms.
+Clone yuniql repo and play with several samples for sqlserver, postgresql, mysql and other platforms. Find your samples here https://github.com/rdagumampan/yuniql/tree/master/samples
 ```console
 git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-getstarted
 cd c:\temp\yuniql-getstarted\samples\sqlserver-all-features-sample
