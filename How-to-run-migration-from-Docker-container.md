@@ -11,16 +11,21 @@ When you call `docker build`, we pull the base image containing the nightly buil
 >NOTE: The container must have access to the target database and server. You may need to configure a firewall rule to accept login requests from the container hosts especially for cloud-based databases.
 
 ## Pre-requisites
-- Docker Client
-- SQL Server or Azure SQL Database
+- [Docker Client](https://www.docker.com/products/docker-desktop), Linux mode
+- [SQL Server or Azure SQL Database](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
  
 ## Prepare database migration project
 
-1. Download the [latest yuniql build for windows](https://ci.appveyor.com/api/projects/rdagumampan/yuniql/artifacts/yuniql-latest-win-x64.zip) and extract locally.
+1. Install yuniql CLI
+Install yuniql CLI with Chocolatey or use alternative ways listed here https://github.com/rdagumampan/yuniql/wiki/Install-yuniql
 
-2. Create new migration workspace<br>
+```console
+choco install yuniql --version 0.328.0
+```
 
-	```bash
+2. Create new migration workspace
+
+	```console
 	yuniql-latest> yuniql init
 	yuniql-latest> dir /O:N
 
@@ -36,7 +41,7 @@ When you call `docker build`, we pull the base image containing the nightly buil
 
 3. Create first script file `setup_tables.sql` on `v0.00`
 
-	```
+	```sql
 	CREATE TABLE [dbo].[Visitor](
 		[VisitorID] [int] IDENTITY(1000,1) NOT NULL,
 		[FirstName] [nvarchar](255) NULL,
@@ -49,13 +54,13 @@ When you call `docker build`, we pull the base image containing the nightly buil
 
 4. Build docker image
 
-	```bash
+	```console
 	docker build -t sqlserver-example .
 	```
 
 5. Run migration from docker
 
-	```bash
+	```console
 	docker run sqlserver-example -c "<your-connection-string>" -a
 	docker logs <your-container-id>-f
 	```
@@ -102,7 +107,7 @@ steps:
 If your company policy disallow pulling images DockerHub, you may build the image internally by cloning the GitHub repo and building docker images locally. The docker files are multi-staged. Please refer to `dockerfile.multi-stage-linux-x64` and `dockerfile.multi-stage-win-x64`.
 
 1. Build images and push to your preferred registry
-```bash
+```console
 docker build -t yuniql -f dockerfile.multi-stage-linux-x64 .
 docker tag yuniql:latest rdagumampan/yuniql:linux-x64-latest
 
@@ -110,7 +115,7 @@ docker login -u="%DOCKERHUB_USERNAME%" -p="%DOCKERHUB_PASSWORD%"
 docker push yuniql:linux-x64-latest
 ```
 
-```bash
+```console
 docker build -t yuniql -f dockerfile.multi-stage-win-x64 .
 docker tag yuniql:latest rdagumampan/yuniql:win-x64-latest
 
