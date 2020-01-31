@@ -46,7 +46,6 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 	...
 	...
 
-	//docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 	var traceService = new ConsoleTraceService { IsDebugEnabled = true };
 	app.UseYuniql(traceService, new YuniqlConfiguration
 	{
