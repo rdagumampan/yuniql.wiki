@@ -15,7 +15,7 @@ v1.0
 	- views
 	- tables
 	- schemas
-	- _dev
+	- _development
 		- storedprocedures
 		- views
 		- tables
@@ -30,7 +30,7 @@ v1.0
 		- views
 		- tables
 		- schemas
-	- _prod
+	- _production
 		- storedprocedures
 		- views
 		- tables
