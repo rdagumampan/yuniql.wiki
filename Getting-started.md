@@ -27,7 +27,7 @@ The following commands `yuniql` to discover the project directory, creates the t
 cd c:\temp\yuniql\sqlserver-sample
 dir
 
-yuniql run -a -k "VwColumnPrefix1=Vw1,VwColumnPrefix2=Vw2,VwColumnPrefix3=Vw3,VwColumnPrefix4=Vw4"
+yuniql run -a
 yuniql info
 
 Version         Created                         CreatedBy
