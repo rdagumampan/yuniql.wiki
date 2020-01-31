@@ -19,17 +19,21 @@ When you call `docker build`, we pull the base image containing the nightly buil
 1. Install yuniql CLI
 Install yuniql CLI with Chocolatey or use alternative ways listed here https://github.com/rdagumampan/yuniql/wiki/Install-yuniql
 
-```console
-choco install yuniql --version 0.328.0
-```
-
+	```console
+	choco install yuniql --version 0.328.0
+	```
+	
 2. Create new migration workspace
 
 	```console
-	yuniql-latest> yuniql init
-	yuniql-latest> dir /O:N
+	md c:\temp\yuniql-docker
+	cd yuniql-docker
+
+	yuniql init
+	dir /O:N
 
 	10/21/2019  22:41    <DIR>          _draft
+	10/21/2019  22:41    <DIR>          _erase
 	10/21/2019  22:41    <DIR>          _init
 	10/21/2019  22:41    <DIR>          _post
 	10/21/2019  22:41    <DIR>          _pre
@@ -62,7 +66,7 @@ choco install yuniql --version 0.328.0
 
 	```console
 	docker run sqlserver-example -c "<your-connection-string>" -a
-	docker logs <your-container-id>-f
+	docker logs <your-container-id> -f
 	```
 
 6. Commit your project into git and use it as input in creating CI/CD pipelines.
@@ -79,7 +83,7 @@ steps:
   displayName: 'docker build'
   inputs:
     command: build
-    Dockerfile: '$(System.DefaultWorkingDirectory)/_rdagumampan_yuniql/samples/sqlserver-sample/Dockerfile'
+    Dockerfile: '$(System.DefaultWorkingDirectory)/_rdagumampan_yuniql/samples/basic-sqlserver-sample/Dockerfile'
     arguments: '-t sqlserver-example'
     addPipelineData: false
 ```
