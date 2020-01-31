@@ -7,7 +7,7 @@ FROM [EMPLOYEEDB_DEV].[dbo].[Employee] E
 ORDER BY E.FirstName ASC
 ```
 
-To resolve this, let's pre-pare your script with token `%{ENV_EMPLOYEEDB}`. You can of course use whatever token name.
+To resolve this, let's pre-pare your script with token `%{ENV-DBNAME-SUFFIX}`. You can of course use whatever token name.
 ```sql
 SELECT E.FirstName, E.LastName, E.Address, E.Email 
 FROM EMPLOYEEDB_%{ENV-DBNAME-SUFFIX}.[dbo].[Employee] E 
