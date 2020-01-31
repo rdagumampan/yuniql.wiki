@@ -1,4 +1,4 @@
-This an express guide to using `yuniql-cli`. Yuniql allows developers and DBAa to run migration steps from CLI, Azure DevOps Tasks, Docker or within .NET Core App. To get started, run these commands line by line via Command Prompt (CMD). 
+This is an express guide to using `yuniql-cli`. Yuniql allows developers and DBAs to run migration steps from CLI. To get started, run these commands line by line via Command Prompt (CMD).
 
 #### Prepare connection
 Set your db connection string in environment variable. This demo uses local SQL Server instance. For more connection string samples, visit https://www.connectionstrings.com/sql-server/.
