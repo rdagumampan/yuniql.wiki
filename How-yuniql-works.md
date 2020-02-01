@@ -1,8 +1,8 @@
 Yuniql organizes your version as directories and scripts as plain `.sql` files. Scripts are executed in the same order as they are listed by your OS. The most typical CLI-based work flow would be:
-- `yuniql init`
-- `yuniql vnext`
-- `yuniql run`
-- `yuniql info`
+- `yuniql init` / initializes your db project structure
+- `yuniql vnext` / increment version
+- `yuniql run` / run migrations
+- `yuniql info` / show existing versions
 
 #### `yuniql init`
 When you run `yuniql init`, a baseline directory structure will be created automatically: 
