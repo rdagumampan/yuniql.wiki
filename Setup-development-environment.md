@@ -3,17 +3,17 @@ Yuniql solution can be built from main solution file Yuniql.sln. When running pl
 |Solution/Directory|Description|
 |---|---|
 |Yuniql.sln|The main solution to build Yuniql CLI with default support for SqlServer. The unit tests and extensibility interfaces for building plugins are here.
-|yuniql-extensibility||
-|yuniql-core||
-|yuniql-platforms|The individual solution folders for plugins to support non-sql server databases. Here we can build PostgreSql and MySql plugins and use Yuniql.PlatformTests to verify.|
-|yuniql-tests||
-|yuniql-cli||
+|yuniql-extensibility|Interfaces to implement to support a database platform. Yuniql.SqlServer, Yuniql.PostgreSql, and Yuniql.MySql all implements the interface.|
+|yuniql-core|Holds main execution engine for running database migrations.|
+|yuniql-platforms|Specific DB platform implementation are placed here. Each directory is compiled as nuget package.|
+|yuniql-tests|Contains unit tests and platform verification test projects.|
+|yuniql-cli|When built, produces the compatible `yuniql.exe` file or publishes .DLLs for Linux clients.|
 
 |Solution/Directory|Description|
 |---|---|
-|yuniql-aspnetcore|The solution folder for supporting yuniql migrations in ASP.NET Core projects.|
-|yuniql-distribution||
-|yuniql-azure-pipelines||
+|yuniql-aspnetcore|Produces Yuniql.AspNetCore nuget package for use in .NET Core WebApp, WebApi and Worker projects.|
+|yuniql-distribution|Holds distribution of yuniql via Chocolatey or other distribution channels.|
+|yuniql-azure-pipelines|Products packages for Azure DevOps Marketplace.|
 
 #### Prerequisites
 * [.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
