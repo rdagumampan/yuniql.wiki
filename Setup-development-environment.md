@@ -1,11 +1,19 @@
-Yuniql solution structure is divided into four parts: Yuniql CLI, Platform Tests, Plugins and AspNetCore. A separate git repo is created for Azure DevOps Pipelines Tasks.
+Yuniql solution can be built from main solution file Yuniql.sln. When running platform tests, you need to set required environment variables first. The table describe the purpose of each directory.
 
-|Solution|Description|
+|Solution/Directory|Description|
 |---|---|
 |Yuniql.sln|The main solution to build Yuniql CLI with default support for SqlServer. The unit tests and extensibility interfaces for building plugins are here.
-|Yuniql.PlatformTests.sln|The test suite for testing Yuniql on supported RDMBS platforms. Here you can run platform tests for SqlServer, PostgreSql and MySql.|
-|yuniql-plugins|The individual solution folders for plugins to support non-sql server databases. Here we can build PostgreSql and MySql plugins and use Yuniql.PlatformTests to verify.|
+|yuniql-extensibility||
+|yuniql-core||
+|yuniql-platforms|The individual solution folders for plugins to support non-sql server databases. Here we can build PostgreSql and MySql plugins and use Yuniql.PlatformTests to verify.|
+|yuniql-tests||
+|yuniql-cli||
+
+|Solution/Directory|Description|
+|---|---|
 |yuniql-aspnetcore|The solution folder for supporting yuniql migrations in ASP.NET Core projects.|
+|yuniql-distribution||
+|yuniql-azure-pipelines||
 
 #### Prerequisites
 * [.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
