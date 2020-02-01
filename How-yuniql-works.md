@@ -5,7 +5,7 @@ Yuniql organizes your version as directories and scripts as plain `.sql` files. 
 - `yuniql info` / show existing versions
 
 #### `yuniql init`
-When you run `yuniql init`, a baseline directory structure will be created automatically: 
+When you run `yuniql init`, a baseline directory structure will be created automatically.
 
 | Directory / File | Usage Description | Execution |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ When you run `yuniql verify`, it checks if all your versions can be executed wit
 
 #### `yuniql info`
 
-`yuniql info` shows all version currently present in the target database
+`yuniql info` shows all version currently present in the target database.
 
 #### `yuniql erase`
 
