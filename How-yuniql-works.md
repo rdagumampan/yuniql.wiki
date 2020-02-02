@@ -1,10 +1,16 @@
-Yuniql organizes your version as directories and scripts as plain `.sql` files. Scripts are executed in the same order as they are listed by your OS. The most typical CLI-based work flow would be:
+Yuniql organizes your database schema version with series of directories and SQL files. Several utility directories and files are also included in default structure to support pre and post migration tasks. A typical baseline structure is show below.
+
+<img src="https://github.com/rdagumampan/yuniql/blob/master/assets/wiki-how-it-works-dir.png" width=700>
+
+## Typical workflow
+Developers and DBAs can work in these sequence:
 - `yuniql init` / initializes your db project structure
 - `yuniql vnext` / increment version
 - `yuniql run` / run migrations
 - `yuniql info` / show existing versions
 
-#### `yuniql init`
+## Supported CLI Commands
+### `yuniql init`
 When you run `yuniql init`, a baseline directory structure will be created automatically.
 
 | Directory / File | Usage Description | Execution |
@@ -19,7 +25,7 @@ When you run `yuniql init`, a baseline directory structure will be created autom
 | *README.md* | A template README file.| |
 | *.gitignore* | A template git ignore file to skip yuniql.exe from being committed.| |
 
-#### `yuniql vnext`
+### `yuniql vnext`
 When you run `yuniql vnext`, it identifies the latest version locally and increment the minor version with the format `v{major}.{minor}`. The command just helps reduce human errors but you can also create any version in the same format manually. 
 
 | `yuniql vnext` CLI Arguments |
@@ -28,7 +34,7 @@ When you run `yuniql vnext`, it identifies the latest version locally and increm
 |`-M`<br>`--major`<br>Increments minor version by creating `vx+1.xx` folder|
 |`-f`<br>`--file <file-name.sql>`<br>Creates an empty sql file in the created major or minor version|
 
-#### `yuniql run`
+### `yuniql run`
 When you run `yuniql run` the first time, it inspects the target database and creates required table to track the versions. All script files in `_init` directory will be executed. The order of execution is as follows `_init`,`_pre`,`vx.xx`,`_draft`,`_post`. Several variations on how we can run migration are listed below.
 
 | `yuniql run` CLI Arguments |
@@ -43,22 +49,22 @@ When you run `yuniql run` the first time, it inspects the target database and cr
 | `--platform "postgresql"`<br>Runs migration in PostgreSql database.|
 | `--plugins-path "c:\temp\.plugins"`<br>Runs migration with plugins located in the path specified |
 
-#### `yuniql verify`
+### `yuniql verify`
 
 When you run `yuniql verify`, it checks if all your versions can be executed without errors. It runs through all the non-versioned script folders (except `_init`) and all migration steps that `yuninql run` takes but without committing the transaction. All changes are rolledback after a successful verification run.
 
 >NOTE: Because it relies on an existing database, you can only use `verify` on database already baselined or versioned.
 
-#### `yuniql info`
+### `yuniql info`
 
 `yuniql info` shows all version currently present in the target database.
 
-#### `yuniql erase`
+### `yuniql erase`
 
 `yuniql erase` discovers and executes all scripts placed in the `_erase` directory. This is especially useful in dev and test environment where teams cannot auto-create new database each test case. The execution is immutable and enclosed in single transaction. The list of objects to drop, the order of when they will be dropped must be manually prepared. 
 
 >WARNING: Be very careful when using this function as it has SEVERE consequences when run in PRODUCTION. Make sure you remove this pipeline task if you are cloning CI/CD pipelines from your DevOps tool.
 
-### Found bugs?
+## Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
