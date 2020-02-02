@@ -1,4 +1,4 @@
-Yuniql organizes your database schema version with series of directories and SQL files. Several utility directories and files are also included in default structure to support pre and post migration tasks. A typical baseline structure is show below.
+Yuniql organizes your database schema version with series of directories and SQL files. Several utility directories and files are also included in default structure to support pre and post migration tasks. A typical baseline structure is show below. Migration follows this execution order `_init [only on first-run]`,`_pre`,`v0.00`,`v.x.xx`,`vx.xx`,`_post`,`_draft`.
 
 <img src="https://github.com/rdagumampan/yuniql/blob/master/assets/wiki-how-it-works-dir.png" width=700>
 
