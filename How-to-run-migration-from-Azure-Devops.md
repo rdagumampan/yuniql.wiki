@@ -1,6 +1,8 @@
-Run your database migration from Azure DevOps Pipelines. The tasks downloads package and cache it for later execution just like how `Use .NET Core` or `Use Node` tasks works. Find Yuniql on [Azure DevOps MarketPlace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions) and create these two tasks:
-1. Use YUNIQL CLI
-2. Run YUNIQL CLI
+Run your database migration from Azure DevOps Pipelines. The tasks downloads package and cache it for later execution just like how `Use .NET Core` or `Use Node` tasks works. Find Yuniql on [Azure DevOps MarketPlace](https://marketplace.visualstudio.com/items?itemName=rdagumampan.yuniql-azdevops-extensions). Install the DevOps Extension and add the following tasks:
+* Use YUNIQL CLI
+* Run YUNIQL CLI
+* Verify YUNIQL CLI
+* Erase YUNIQL CLI
 
 ## Pre-requisites
 - A yuniql-structured database repository
@@ -53,6 +55,14 @@ This download and installs the yuniql-cli.
 ### Run YUNIQL CLI Task
 
 ![](https://rdagumampan.gallerycdn.vsassets.io/extensions/rdagumampan/yuniql-azdevops-extensions/0.56.0/1576914414829/images/screenshot-02.png)
+
+## Verify YUNIQL CLI Task
+Runs an uncommitted migration run. This performs a dry-run migration to verify if all works good should the versions be decided to be applied. Requires at least one successful run was made in the target database.
+
+## Erase YUNIQL CLI Task
+Erases the target database objects (tables, procedures, functions, and others) using user defined clean-up scripts placed in `_erase` directory. Yuniql doesn't have automated erasure so user have to prepare the scope of erasure. 
+
+>WARNING: This is helpful in Dev and Test. Be very careful and remove this task when cloning pipelines for Production!
 
 ## Found bugs?
 
