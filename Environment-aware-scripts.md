@@ -16,7 +16,7 @@ v1.00
     - setup_tables.sql
 ```
 
-Example #1: Organizes script by directory
+Example #1: Organizes script in sub-directory
 ```console
 v1.00
 + setup-tables
