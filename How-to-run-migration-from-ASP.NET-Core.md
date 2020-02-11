@@ -17,7 +17,7 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 
 Create new web app
 
-```csharp
+```console
 dotnet --version
 3.0.100
 
@@ -27,7 +27,7 @@ cd aspnetcore-sample
 
 Add `Yuniql.AspNetCore`
 
-```csharp
+```console
 dotnet add package Yuniql.AspNetCore
 dotnet build
 ```
@@ -57,7 +57,7 @@ app.UseYuniql(traceService, new YuniqlConfiguration
 
 Test run
 
-```csharp
+```console
 dotnet build
 dotnet run --debug
 ```
