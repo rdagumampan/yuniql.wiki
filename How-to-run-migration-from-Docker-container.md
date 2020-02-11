@@ -16,60 +16,60 @@ When you call `docker build`, we pull the base image containing the nightly buil
  
 ## Prepare database migration project
 
-1. Install yuniql CLI
+Install yuniql CLI
 Install yuniql CLI with Chocolatey or use alternative ways listed here https://github.com/rdagumampan/yuniql/wiki/Install-yuniql
 
-	```console
-	choco install yuniql --version 0.328.0
-	```
+```console
+choco install yuniql --version 0.328.0
+```
 	
-2. Create new migration workspace
+Create new migration workspace
 
-	```console
-	md c:\temp\yuniql-docker
-	cd yuniql-docker
+```console
+md c:\temp\yuniql-docker
+cd yuniql-docker
 
-	yuniql init
-	dir /O:N
+yuniql init
+dir /O:N
 
-	10/21/2019  22:41    <DIR>          _draft
-	10/21/2019  22:41    <DIR>          _erase
-	10/21/2019  22:41    <DIR>          _init
-	10/21/2019  22:41    <DIR>          _post
-	10/21/2019  22:41    <DIR>          _pre
-	10/21/2019  22:41    <DIR>          v0.00
-	10/21/2019  22:41                   Dockerfile
-	10/21/2019  22:41                   README.md
-	10/21/2019  22:41                   .gitignore
-	```
+10/21/2019  22:41    <DIR>          _draft
+10/21/2019  22:41    <DIR>          _erase
+10/21/2019  22:41    <DIR>          _init
+10/21/2019  22:41    <DIR>          _post
+10/21/2019  22:41    <DIR>          _pre
+10/21/2019  22:41    <DIR>          v0.00
+10/21/2019  22:41                   Dockerfile
+10/21/2019  22:41                   README.md
+10/21/2019  22:41                   .gitignore
+```
 
-3. Create first script file `setup_tables.sql` on `v0.00`
+Create first script file `setup_tables.sql` on `v0.00`
 
-	```sql
-	CREATE TABLE [dbo].[Visitor](
-		[VisitorID] [int] IDENTITY(1000,1) NOT NULL,
-		[FirstName] [nvarchar](255) NULL,
-		[LastName] [varchar](255) NULL,
-		[Address] [nvarchar](255) NULL,
-		[Email] [nvarchar](255) NULL
-	) ON [PRIMARY];
-	GO
-	```
+```sql
+CREATE TABLE [dbo].[Visitor](
+	[VisitorID] [int] IDENTITY(1000,1) NOT NULL,
+	[FirstName] [nvarchar](255) NULL,
+	[LastName] [varchar](255) NULL,
+	[Address] [nvarchar](255) NULL,
+	[Email] [nvarchar](255) NULL
+) ON [PRIMARY];
+GO
+```
 
-4. Build docker image
+Build docker image
 
-	```console
-	docker build -t sqlserver-example .
-	```
+```console
+docker build -t sqlserver-example .
+```
 
-5. Run migration from docker
+Run migration from docker
 
-	```console
-	docker run sqlserver-example -c "<your-connection-string>" -a
-	docker logs <your-container-id> -f
-	```
+```console
+docker run sqlserver-example -c "<your-connection-string>" -a
+docker logs <your-container-id> -f
+```
 
-6. Commit your project into git and use it as input in creating CI/CD pipelines.
+Commit your project into git and use it as input in creating CI/CD pipelines.
 
 ## Setup Azure DevOps Pipelines
 The following pipelines runs `sqlserver-sample` project into Azure SQL Database. The samples are available on [Yuniql GitHub repository](https://github.com/rdagumampan/yuniql/tree/master/samples/sqlserver-sample). You may clone the repo to test the pipelines.
@@ -110,7 +110,8 @@ steps:
 
 If your company policy disallow pulling images DockerHub, you may build the image internally by cloning the GitHub repo and building docker images locally. The docker files are multi-staged. Please refer to `dockerfile.multi-stage-linux-x64` and `dockerfile.multi-stage-win-x64`.
 
-1. Build images and push to your preferred registry
+Build images and push to your preferred registry
+
 ```console
 docker build -t yuniql -f dockerfile.multi-stage-linux-x64 .
 docker tag yuniql:latest rdagumampan/yuniql:linux-x64-latest
@@ -127,7 +128,7 @@ docker login -u="%DOCKERHUB_USERNAME%" -p="%DOCKERHUB_PASSWORD%"
 docker push yuniql:win-x64-latest
 ```
 
-2. Modify the Docker file of your database project
+Modify the Docker file of your database project
 
 ```dockerfile
 #FROM rdagumampan/yuniql:linux-x64-latest
