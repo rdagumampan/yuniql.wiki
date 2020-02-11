@@ -15,52 +15,52 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 
 ## Run migration from .NET Core web app
 
-1. Create new web app
+Create new web app
 
-	```csharp
-	dotnet --version
-	3.0.100
+```csharp
+dotnet --version
+3.0.100
 
-	dotnet new web -o aspnetcore-sample
-	cd aspnetcore-sample
-	```
+dotnet new web -o aspnetcore-sample
+cd aspnetcore-sample
+```
 
-2. Add `Yuniql.AspNetCore`
+Add `Yuniql.AspNetCore`
 
-	```csharp
-	dotnet add package Yuniql.AspNetCore
-	dotnet build
-	```
+```csharp
+dotnet add package Yuniql.AspNetCore
+dotnet build
+```
 
-3. Copy sample database into `_db` directory in your project
+Copy sample database into `_db` directory in your project
 
-	```console
-	git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-aspnetcore
-	cd c:\temp\yuniql-aspnetcore\samples\basic-sqlserver-sample
-	```
+```console
+git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-aspnetcore
+cd c:\temp\yuniql-aspnetcore\samples\basic-sqlserver-sample
+```
 	
-4. Modify the `Configure` method of `Startup.cs`, add these lines
+Modify the `Configure` method of `Startup.cs`, add these lines
 	
-	```csharp
-	using Yuniql.AspNetCore;
-	...
-	...
+```csharp
+using Yuniql.AspNetCore;
+...
+...
 
-	var traceService = new ConsoleTraceService { IsDebugEnabled = true };
-	app.UseYuniql(traceService, new YuniqlConfiguration
-	{
-		WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
-		ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
-		AutoCreateDatabase = true
-	});
-	```
+var traceService = new ConsoleTraceService { IsDebugEnabled = true };
+app.UseYuniql(traceService, new YuniqlConfiguration
+{
+	WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
+	ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
+	AutoCreateDatabase = true
+});
+```
 
-4. Test run
+Test run
 
-	```csharp
-	dotnet build
-	dotnet run --debug
-	```
+```csharp
+dotnet build
+dotnet run --debug
+```
 
 ## Found bugs?
 
