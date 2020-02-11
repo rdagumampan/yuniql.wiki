@@ -24,7 +24,7 @@ CREATE TABLE Visitor (
 	Address NVARCHAR(255),
 	Email NVARCHAR(255)
 );
-	```
+```
 
 Create a `Visitor.csv` on version `v0.01`
 
