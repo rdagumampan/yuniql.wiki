@@ -4,7 +4,7 @@ This is an express guide to using `yuniql-cli`. Yuniql allows developers and DBA
 Install yuniql CLI with Chocolatey or use alternative ways listed here https://github.com/rdagumampan/yuniql/wiki/Install-yuniql
 
 ```console
-choco install yuniql --version 0.328.0
+choco install yuniql --version 0.350.0
 ```
 
 #### Download samples
