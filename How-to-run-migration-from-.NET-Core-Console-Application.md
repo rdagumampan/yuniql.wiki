@@ -15,66 +15,66 @@ docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d m
 
 ## Run migration from .NET Core console app
 
-1. Create new web app
+Create new web app
 
-	```csharp
-	dotnet --version
-	3.0.100
+```csharp
+dotnet --version
+3.0.100
 
-	dotnet new console -o console-sample
-	cd console-sample
-	```
+dotnet new console -o console-sample
+cd console-sample
+```
 
-2. Add `Yuniql.AspNetCore`
+Add `Yuniql.AspNetCore`
 
-	```csharp
-	dotnet add package Yuniql.Core
-	dotnet build
-	```
+```csharp
+dotnet add package Yuniql.Core
+dotnet build
+```
 
-3. Copy sample database into `_db` directory in your project
+Copy sample database into `_db` directory in your project
 
-	```console
-	git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-console
-	cd c:\temp\yuniql-console\samples\basic-sqlserver-sample
-	```
+```console
+git clone https://github.com/rdagumampan/yuniql.git c:\temp\yuniql-console
+cd c:\temp\yuniql-console\samples\basic-sqlserver-sample
+```
 	
-4. Modify the `Main` method of `Program.cs`
+Modify the `Main` method of `Program.cs`
 	
-	```csharp
-	using Yuniql.Core;
-	...
-	...
+```csharp
+using Yuniql.Core;
+...
+...
 
-	static void Main(string[] args)
+static void Main(string[] args)
+{
+	var traceService = new ConsoleTraceService { IsDebugEnabled = true };
+	var configuration = new YuniqlConfiguration
 	{
-		var traceService = new ConsoleTraceService { IsDebugEnabled = true };
-		var configuration = new YuniqlConfiguration
-		{
-			WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
-			ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
-			AutoCreateDatabase = true
-		};
+		WorkspacePath = Path.Combine(Environment.CurrentDirectory, "_db"),
+		ConnectionString = "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!",
+		AutoCreateDatabase = true
+	};
 
-		var migrationServiceFactory = new MigrationServiceFactory(traceService);
-		var migrationService = migrationServiceFactory.Create();
-		migrationService.Initialize(configuration.ConnectionString);
-		migrationService.Run(
-			configuration.WorkspacePath,
-			configuration.TargetVersion,
-			configuration.AutoCreateDatabase,
-			configuration.Tokens,
-			configuration.VerifyOnly,
-			configuration.Delimiter);
-	}
-	```
+	var migrationServiceFactory = new MigrationServiceFactory(traceService);
+	var migrationService = migrationServiceFactory.Create();
+	migrationService.Initialize(configuration.ConnectionString);
+	migrationService.Run(
+		configuration.WorkspacePath,
+		configuration.TargetVersion,
+		configuration.AutoCreateDatabase,
+		configuration.Tokens,
+		configuration.VerifyOnly,
+		configuration.Delimiter);
+}
+```
 
-4. Test run
+Test run
 
-	```csharp
-	dotnet build
-	dotnet run --debug
-	```
+```csharp
+dotnet build
+dotnet run --debug
+```
 
 ## Found bugs?
 
