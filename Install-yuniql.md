@@ -10,7 +10,7 @@ yuniql version
 ### Install with .NET Core Global Tool
 Installs latest yuniql CLI with .NET Core Global Tool. Requires .NET Core 3.0 SDK installed. See SDK here https://dotnet.microsoft.com/download/dotnet-core/3.1
 ```console
-dotnet tool install -g yuniql
+dotnet tool install -g yuniql.cli
 yuniql version
 ```
 
