@@ -3,7 +3,7 @@
 ### Install with Chocolatey
 Downloads latest yuniql CLI with [Chocolatey](https://chocolatey.org/) package manager. See further instructions here https://chocolatey.org/install.
 ```console
-choco install yuniql --version 0.350.0
+choco install yuniql --version 0.328.0
 yuniql version
 ```
 
