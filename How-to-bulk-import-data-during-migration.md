@@ -4,7 +4,7 @@ Install Yuniql CLI<br>
 https://github.com/rdagumampan/yuniql/wiki/Install-yuniql.
 
 ```console
-choco install yuniql --version 0.350.0
+choco install yuniql --version 0.328.0
 ```
 
 Initialize local version
