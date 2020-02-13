@@ -1,16 +1,16 @@
 ## [[Home]]
 
-* [Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
-* [Migrate via ASP.NET Core](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
-* [Migrate via Console App](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-.NET-Core-Console-Application)
-* [Migrate via Azure Devops](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
-* [Migrate via Docker](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
-* [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
+[Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)<br>
+[Migrate via ASP.NET Core](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)<br>
+[Migrate via Console App](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-.NET-Core-Console-Application)<br>
+[Migrate via Azure Devops](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)<br>
+[Migrate via Docker](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)<br>
+[Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)<br>
 	* [`powershell`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-powershell)
 	* [`choco install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-chocolatey)
 	* [`dotnet tool`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-net-core-global-tool)
 	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-nuget-package)
-* [Feature roadmap](https://github.com/rdagumampan/yuniql/wiki/feature-roadmap)
+[Feature roadmap](https://github.com/rdagumampan/yuniql/wiki/feature-roadmap)<br>
 
 ## Digging deeper
 
