@@ -10,6 +10,7 @@
 	* [`choco install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-chocolatey)
 	* [`dotnet tool`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-net-core-global-tool)
 	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-nuget-package)
+* [Feature roadmap](https://github.com/rdagumampan/yuniql/wiki/feature-roadmap)
 
 ## Digging deeper
 
