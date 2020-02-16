@@ -1,8 +1,8 @@
 ## [[Home]]
 
 * [Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
-* [Migrate via asp.net core app](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
-* [Migrate via console app](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-.NET-Core-Console-Application)
+* [Migrate via asp.net core application](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
+* [Migrate via console application](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-.NET-Core-Console-Application)
 * [Migrate via azure devops pipelines](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
 * [Migrate via docker container](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
 * [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
