@@ -1,34 +1,5 @@
 ## [[Home]]
 
-* [Getting started](https://github.com/rdagumampan/yuniql/wiki/Getting-started)
-* [Migrate via asp.net core application](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-ASP.NET-Core)
-* [Migrate via console application](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-.NET-Core-Console-Application)
-* [Migrate via azure devops pipelines](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-Azure-Devops)
-* [Migrate via docker container](https://github.com/rdagumampan/yuniql/wiki/How-to-run-migration-from-docker-container)
-* [Intstall yuniql](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql)
-	* [`powershell`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-powershell)
-	* [`choco install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-chocolatey)
-	* [`dotnet install`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-with-net-core-global-tool)
-	* [`nuget package`](https://github.com/rdagumampan/yuniql/wiki/Install-yuniql#install-nuget-package)
-
-## Digging deeper
-
-* [How yuniql works](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works)
-	* [`yuniql init`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-init)
-	* [`yuniql vnext`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-vnext)
-	* [`yuniql run`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-run)
-	* [`yuniql verify`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-verify)
-	* [`yuniql info`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-info)	
-	* [`yuniql erase`](https://github.com/rdagumampan/yuniql/wiki/How-yuniql-works#yuniql-erase)	
-* [Token replacement](https://github.com/rdagumampan/yuniql/wiki/How-to-apply-token-replacement)
-* [Bulk import csv data](https://github.com/rdagumampan/yuniql/wiki/How-to-bulk-import-data-during-migration)
-* [Environment-aware scripts](https://github.com/rdagumampan/yuniql/wiki/Environment-aware-scripts)
-* [Supported databases](https://github.com/rdagumampan/yuniql/wiki/Supported-database-platforms)
-* [Environment variables](https://github.com/rdagumampan/yuniql/wiki/Environment-variables)
-* [Version your database](https://github.com/rdagumampan/yuniql/wiki/How-to-baseline-your-database)
-* [Known issues](https://github.com/rdagumampan/yuniql/wiki/Known-issues)
-* [Best practices](https://github.com/rdagumampan/yuniql/wiki/Best-practices)
-
 ## Building the solution
 
 * [Setup dev environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
