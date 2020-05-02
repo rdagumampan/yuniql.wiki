@@ -20,7 +20,7 @@ Yuniql solution can be built from main solution file Yuniql.sln. When running pl
 * [VS Code / Visual Studio 2019](https://code.visualstudio.com/download)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop), its much easier to run platform tests with containerized databases! :)
 
-#### 2. Fork repository in GitHub
+#### 2. Create your own forked repository in GitHub
 
 ```console
 cd c:\temp
