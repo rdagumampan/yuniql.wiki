@@ -3,7 +3,7 @@
 ### Building the solution
 
 * [Setup dev environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
-* [Support new platform](https://github.com/rdagumampan/yuniql/wiki/Support-new-db-platform)
+* [Developer for new platform](https://github.com/rdagumampan/yuniql/wiki/Support-new-db-platform)
 * [Build nuget packages](https://github.com/rdagumampan/yuniql/wiki/Build-nuget-packages)
 
 ### Contributing & support
