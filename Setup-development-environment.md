@@ -51,8 +51,7 @@ SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=helloyuniql;User I
 
 Run migrations
 ```
-cd c:\temp\yuniql\samples\basic-sqlserver-sample
-yuniql run -a
+yuniql run -a -p "c:\temp\yuniql\samples\basic-sqlserver-sample"
 yuniql info
 ```
 
