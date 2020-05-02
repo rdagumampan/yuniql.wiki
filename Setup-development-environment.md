@@ -15,26 +15,48 @@ Yuniql solution can be built from main solution file Yuniql.sln. When running pl
 |yuniql-distribution|Holds distribution of yuniql via Chocolatey or other distribution channels.|
 |yuniql-azure-pipelines|Products packages for Azure DevOps Marketplace.|
 
-#### Prerequisites
-* [.NET Core 3.0 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
+#### 1. Install prerequisites
+* [.NET Core 3.0+ SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
 * [VS Code / Visual Studio 2019](https://code.visualstudio.com/download)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop), its much easier to run platform tests with containerized databases! :)
 
-#### Building the code
+#### 2. Fork repository in GitHub
+
+```
+cd c:\temp
+git clone {your-forked-repo-url-here}.git
+```
+
+#### 3. Build the code
 
 ```console
-cd yuniql-cli
+cd c:\temp\yuniql\yuniql-cli
 dotnet build
 ```
 
-#### Publishing as self-contained application (win-x64)
+#### 4. Publish as an executable `yuniql.exe`
 
 ```console
-cd yuniql-cli
+cd c:\temp\yuniql\yuniql-cli
 dotnet publish -c release -r win-x64 /p:publishsinglefile=true /p:publishtrimmed=true
 ```
 
-#### Running platform tests
+#### 5. Run with CLI
+
+Prepare your target database, here we use SqlServer on Docker
+```console
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=helloyuniql;User Id=SA;Password=P@ssw0rd!"
+```
+
+Run migrations
+```
+cd c:\temp\yuniql\yuniql-cli
+yuniql run -a
+yuniql info
+```
+
+#### 6. Run platform tests
 
 https://github.com/rdagumampan/yuniql/blob/master/yuniql-tests/platform-tests/README.md
 
