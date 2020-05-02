@@ -22,7 +22,7 @@ Yuniql solution can be built from main solution file Yuniql.sln. When running pl
 
 #### 2. Fork repository in GitHub
 
-```
+```console
 cd c:\temp
 git clone {your-forked-repo-url-here}.git
 ```
@@ -50,7 +50,9 @@ SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=helloyuniql;User I
 ```
 
 Run migrations
-```
+```console
+cd C:\temp\yuniql\yuniql-cli\bin\release\netcoreapp3.0\win-x64\publish\
+
 yuniql run -a -p "c:\temp\yuniql\samples\basic-sqlserver-sample"
 yuniql info
 ```
