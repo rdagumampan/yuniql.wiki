@@ -1,5 +1,7 @@
 Yuniql solution can be built from main solution file Yuniql.sln. When running platform tests, you need to set required environment variables first. The table describe the purpose of each directory.
 
+
+### Solution Structure
 |Solution/Directory|Description|
 |---|---|
 |Yuniql.sln|The main solution to build Yuniql CLI with default support for SqlServer. The unit tests and extensibility interfaces for building plugins are here.
@@ -14,6 +16,8 @@ Yuniql solution can be built from main solution file Yuniql.sln. When running pl
 |yuniql-aspnetcore|Produces Yuniql.AspNetCore nuget package for use in .NET Core WebApp, WebApi and Worker projects.|
 |yuniql-distribution|Holds distribution of yuniql via Chocolatey or other distribution channels.|
 |yuniql-azure-pipelines|Products packages for Azure DevOps Marketplace.|
+
+### Build the Solution
 
 #### 1. Install prerequisites
 * [.NET Core 3.0+ SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0)
@@ -57,7 +61,7 @@ yuniql run -a -p "c:\temp\yuniql\samples\basic-sqlserver-sample"
 yuniql info
 ```
 
-#### 6. Run platform tests
+### Run Platform Tests
 
 https://github.com/rdagumampan/yuniql/blob/master/yuniql-tests/platform-tests/README.md
 
