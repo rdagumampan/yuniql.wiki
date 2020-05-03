@@ -1,3 +1,5 @@
+## **** DEPRECATED CONTENT ###
+
 YUNIQL works with SqlServer by default while all other RDBMS platforms like MySql and PostgreSql are available as plugins. YUNIQL detects plugins by reflecting through the DLLs inside the `.plugins` folder of the workspace or from the value of environment variable `YUNIQL_PLUGINS`. These are the steps to implement your own plugin:
 
 ## Prerequisites:
