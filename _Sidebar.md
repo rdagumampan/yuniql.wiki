@@ -8,7 +8,7 @@
 
 ### Contributing & support
 
-* [Report bug](https://github.com/rdagumampan/yuniql/issues/new)
+* [Report issue](https://github.com/rdagumampan/yuniql/issues/new)
 * [Request feature](https://github.com/rdagumampan/yuniql/issues/new)
 * [Twitter #yuniql](https://twitter.com/hashtag/yuniql)
 * [Blogs and other resources](http://www.rdagumampan.com)
