@@ -1,0 +1,3 @@
+Hi, I am Rodel Dagumampan, maintainer of yuniql and welcome to yuniql contrubutor page. I hope to give you and light and easy start of how you can help make `yuniql` as robust and effective database devops tool.
+
+If this is your first time to participate in an open source initiative, I suggest you look at issues labeled as `first-timers-friendly`. When found an interesting case, you can Fork this repository, clone to you dev machine, create a local branch, and make Pull Requests so I can review and merge your changes. This can help you understand the process https://github.com/firstcontributions/first-contributions/blob/master/README.md#tutorials-using-other-tools.
