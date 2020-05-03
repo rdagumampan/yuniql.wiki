@@ -1,8 +1,3 @@
-### Build and publish all `nuget` packages
-```console
-build-nupkgs.bat
-```
-
 ### Build and publish `Yuniql.Extensibility`
 ```console
 dotnet pack ./yuniql-extensibility/Yuniql.Extensibility.csproj -p:packageversion=0.2.0 -c release -o nupkgs
