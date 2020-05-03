@@ -1,12 +1,12 @@
 ## [[Home]]
 
-### Building the solution
+### Contributing guide
 
 * [Setup your dev environment](https://github.com/rdagumampan/yuniql/wiki/Setup-development-environment)
 * [Develop for new db platform](https://github.com/rdagumampan/yuniql/wiki/Support-new-db-platform)
 * [Build nuget packages](https://github.com/rdagumampan/yuniql/wiki/Build-nuget-packages)
 
-### Contributing & support
+### Asking support & feedback
 
 * [Report issue](https://github.com/rdagumampan/yuniql/issues/new)
 * [Request feature](https://github.com/rdagumampan/yuniql/issues/new)
