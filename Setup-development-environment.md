@@ -6,7 +6,7 @@ If this is your first time to participate in an open source initiative, you may 
 
 ### Solution Structure
 
-Yuniql solution can be built from main solution file Yuniql.sln. When running platform tests, you need to set required environment variables first. The table describe the purpose of each directory.
+Yuniql solution can be built from main solution file Yuniql.sln. Within the solution, you can run and execute unit tests and platfor verification tests. The table below describe the purpose of each directory.
 
 |Solution/Directory|Description|
 |---|---|
