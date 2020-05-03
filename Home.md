@@ -1,4 +1,4 @@
->Our WIKI serve as documentation for using Yuniql. If you find outdated content, inaccurate piece or would like us to create a topic or tutorial, please let us know by [creating an issue](https://github.com/rdagumampan/yuniql/issues/new).
+>All documentation has been moved to https://yuniql.io/docs/. If you found outdated content, inaccurate piece or would like us to create a topic or tutorial, please let us know by [creating an issue](https://github.com/rdagumampan/yuniql/issues/new).
 
 Yuniql is a schema versioning and database migration engine for SQL Server, PostgreSql, MySql and others. Yuniql promotes and facilitates an end-to-end database DevOps discipline. From schema versioning, fresh database provisioning and to continuous delivery pipeline tasks.
 
