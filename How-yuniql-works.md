@@ -30,8 +30,8 @@ When `yuniql vnext` is issued, it identifies the latest version locally and incr
 
 | `yuniql vnext` CLI Arguments |
 | :--- |
-|`-m`<br>`--minor`<br>Default option. Increments major version by creating `vx.xx+1` folder|
-|`-M`<br>`--major`<br>Increments minor version by creating `vx+1.xx` folder|
+|`-m`<br>`--minor`<br>Default option. Increments minor version by creating `vx.xx+1` folder|
+|`-M`<br>`--major`<br>Increments major version by creating `vx+1.xx` folder|
 |`-f`<br>`--file <file-name.sql>`<br>Creates an empty sql file in the created major or minor version|
 
 ### `yuniql run`
