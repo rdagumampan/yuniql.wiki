@@ -9,6 +9,8 @@ YUNIQL works with SqlServer by default while all other RDBMS platforms like MySq
 ## Build your plugin
 The following steps shows how support MySql plugin was built from a new dotnet class library and how to run the platform tests to target this plugin.
 
+### Create new prject `Yuniql.<YourDataPlatformName>` ex `Yuniql.Snowflake`
+
 1. Create a new project
 
 	```console
@@ -21,11 +23,17 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 	dotnet add package Yuniql.Extensibility
 	```
 
-3. Implement `IDataService`
+3. Implement `IDataService` such as `Yuniql.Snowflake.SnowflakeDataService`
 
-4. Implement `IBulkImportService`
+4. Implement `IBulkImportService` such as `Yuniql.Snowflake.SnowflakeBulkImportService`
 
-5. Implement `ITestDataService`
+5. Add some icons and attach LICENSE.md
+
+6. Update `Yuniql.Core.SUPPORTED_DATABASES`
+
+7. Update `Yuniql.CLI.MigrationServiceFactory`
+
+8. Update `Yuniql.CLI.CommandLineService.cs` on `RunPlatformsOption` method
 
 ## Unit test your plugin
 
