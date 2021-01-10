@@ -31,6 +31,10 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 
 8. Update `Yuniql.CLI.CommandLineService.cs` on `RunPlatformsOption` method
 
+9. Update `TestDataServiceFactory`
+
+10. Implement new data service in `Yuniql.PlatformTests.Platforms`
+
 ## Unit test your plugin
 
 1. Create new test project
