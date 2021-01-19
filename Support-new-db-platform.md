@@ -48,9 +48,10 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 
 ### Update platform test projects
 
-* Update `Yuniql.PlatformTest.TestDataServiceFactory`
-* Update `Yuniql.PlatformTest.MigrationServiceFactory`
-* Update `Yuniql.PlatformTests.Platforms/Snowflake`
+* Create platforms by copying existing test data services
+* Implement new `TestDataService`
+* Update `Yuniql.PlatformTest.Setup.TestDataServiceFactory`
+* Update `Yuniql.PlatformTest.Setup.MigrationServiceFactory`
 
 ### Unit test your plugin
 
