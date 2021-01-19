@@ -5,55 +5,49 @@
 ## Build your plugin
 The following steps shows how support MySql plugin was built from a new dotnet class library and how to run the platform tests to target this plugin.
 
-### Create new prject `Yuniql.<YourDataPlatformName>` ex `Yuniql.Snowflake`
+### Create new project
 
-1. Create a new project
+* Create a new project and name it `Yuniql.<YourDataPlatformName>` ex `Yuniql.Snowflake`
 
 	```console
 	dotnet new classlib -o mysql
 	```
 
-2. Use `Yuniql.Extensibility`
+* Use `Yuniql.Extensibility`
 
 	```console
 	dotnet add package Yuniql.Extensibility
 	```
 
-3. Implement `IDataService` such as `Yuniql.Snowflake.SnowflakeDataService`
-
-4. Implement `IBulkImportService` such as `Yuniql.Snowflake.SnowflakeBulkImportService`
-
-5. Add some icons and attach LICENSE.md
-
-6. Update `Yuniql.Core.SUPPORTED_DATABASES`
-
-7. Update `Yuniql.CLI.MigrationServiceFactory`
-
-8. Update `Yuniql.CLI.CommandLineService.cs` on `RunPlatformsOption` method
+* Implement `IDataService` such as `Yuniql.Snowflake.SnowflakeDataService`
+* Implement `IBulkImportService` such as `Yuniql.Snowflake.SnowflakeBulkImportService`
+* Add some icons and attach LICENSE.md
+* Update `Yuniql.Core.SUPPORTED_DATABASES`
+* Update `Yuniql.CLI.MigrationServiceFactory`
+* Update `Yuniql.CLI.CommandLineService.cs` on `RunPlatformsOption` method
 
 
-## Update test projects
+### Update platform test projects
 
-- Yuniql.PlatformTest.TestDataServiceFactory
-- Yuniql.PlatformTest.MigrationServiceFactory
-- Yuniql.PlatformTests.Platforms/Snowflake
+* Update `Yuniql.PlatformTest.TestDataServiceFactory`
+* Update `Yuniql.PlatformTest.MigrationServiceFactory`
+* Update `Yuniql.PlatformTests.Platforms/Snowflake`
 
+### Unit test your plugin
 
-## Unit test your plugin
-
-1. Create new test project
+* reate new test project
 
 	```console
 	dotnet new mstest -o unitests
 	```
 
-2. Use `Yuniql.Core`
+* Use `Yuniql.Core`
 
 	```console
 	dotnet add package Yuniql.Core
 	```
 
-3. Test run
+* Test run
 
 	```csharp
 	[TestMethod]
@@ -84,15 +78,15 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 	}
 	```
 
-## Platform test your plugin
+### Platform test your plugin
 
-1. Prepare your database (pref with a container instance)
+* Prepare your database (pref with a container instance)
 	
 	```console
 	docker run --name mysql -e MYSQL_ROOT_PASSWORD=app -d -p 3306:3306 mysql:latest --default-authentication-plugin=mysql_native_password
 	```
 
-2. Configure your connection string
+* Configure your connection string
 
 	```console
 	cd yuniql-plugins\mysql\src
@@ -103,7 +97,7 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 	SETX YUNIQL_TEST_CONNECTION_STRING "Server=localhost;Port=3306;Database=yuniqldb;Uid=root;Pwd=app;"
 	```
 
-3. Run the platform tests
+* Run the platform tests
 	
 	```console
 	cd yuniql-platformtests
@@ -111,6 +105,6 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 	dotnet test -v n
 	```
 
-## Found bugs?
+### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
