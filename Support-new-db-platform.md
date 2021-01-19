@@ -18,6 +18,8 @@ The following steps shows how support MySql plugin was built from a new dotnet c
  * `Product`
  * `Description`
  * `Documentation`
+* Build the project
+
 
 ### Create new project
 
@@ -36,10 +38,13 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 * Implement `IDataService` such as `Yuniql.Snowflake.SnowflakeDataService`
 * Implement `IBulkImportService` such as `Yuniql.Snowflake.SnowflakeBulkImportService`
 * Add some icons and attach LICENSE.md
+
+### Use new platform in `Core` and `CLI`
+* Add project reference in `Yuniql.CLI` and build the project
 * Update `Yuniql.Core.SUPPORTED_DATABASES`
 * Update `Yuniql.CLI.MigrationServiceFactory`
 * Update `Yuniql.CLI.CommandLineService.cs` on `RunPlatformsOption` method
-
+* Build the project
 
 ### Update platform test projects
 
