@@ -44,6 +44,7 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 * Update `Yuniql.Core.SUPPORTED_DATABASES`
 * Update `Yuniql.CLI.MigrationServiceFactory`
 * Update `Yuniql.CLI.CommandLineService.cs` on `RunPlatformsOption` method
+* Update `Yuniql.CLI\README`
 * Build the project
 
 ### Update platform test projects
