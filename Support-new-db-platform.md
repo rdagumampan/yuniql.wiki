@@ -5,6 +5,20 @@
 ## Build your plugin
 The following steps shows how support MySql plugin was built from a new dotnet class library and how to run the platform tests to target this plugin.
 
+### Create new project from existing platform
+
+* Copy the platform directory and rename (ex from postgresql-Copy into redshift_ 
+* Rename `.csproj` file
+* Rename `.xml` file
+* Add the existing project into solution
+* Rename all `.cs` files where it best fit
+* Edit project file properties
+ * `AssemblyName`
+ * `RootNamespace`
+ * `Product`
+ * `Description`
+ * `Documentation`
+
 ### Create new project
 
 * Create a new project and name it `Yuniql.<YourDataPlatformName>` ex `Yuniql.Snowflake`
