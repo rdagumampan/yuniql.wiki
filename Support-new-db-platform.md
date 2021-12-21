@@ -127,6 +127,13 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 	dotnet test -v n
 	```
 
+### Documentation
+
+* Add page in yuniql-web
+* Add samples in yuniql-examples
+* Write a blog on getting started using the samples repo
+
+
 ### Found bugs?
 
 Help us improve further please [create an issue](https://github.com/rdagumampan/yuniql/issues/new).
