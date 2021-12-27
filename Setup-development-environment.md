@@ -10,7 +10,7 @@ Yuniql solution can be built from main solution file Yuniql.sln. Within the solu
 
 |Solution/Directory|Description|
 |---|---|
-|Yuniql.sln|The main solution to build Yuniql CLI with default support for SqlServer. The unit tests and extensibility interfaces for building plugins are here.
+|yuniql.sln|The main solution to build Yuniql CLI with default support for SqlServer. The unit tests and extensibility interfaces for building plugins are here.
 |yuniql-extensibility|Interfaces to implement to support a database platform. Yuniql.SqlServer, Yuniql.PostgreSql, and Yuniql.MySql all implements the interface.|
 |yuniql-core|Holds main execution engine for running database migrations.|
 |yuniql-platforms|Specific DB platform implementation are placed here. Each directory is compiled as nuget package.|
@@ -51,7 +51,7 @@ cd c:\temp\yuniql\yuniql-cli
 dotnet publish -c release -r win-x64 /p:publishsinglefile=true /p:publishtrimmed=true
 ```
 
-#### 5. Run with CLI
+#### 5. Test run simple migrations for sql server
 
 Prepare your target database, here we use SqlServer on Docker
 ```console
@@ -67,8 +67,36 @@ yuniql run -a -p "c:\temp\yuniql\samples\basic-sqlserver-sample"
 yuniql info
 ```
 
-### Run Platform Tests
+#### 5. Run all platform tests for sql server
 
+Deploy local database container
+
+```console
+docker run --rm -dit -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
+```
+
+Configure your test environment
+
+```console
+cd C:\temp\yuniql\yuniql-cli
+dotnet publish -c release -r win-x64 /p:publishsinglefile=true /p:publishtrimmed=true
+
+SETX YUNIQL_TEST_PLATFORM "sqlserver"
+SETX YUNIQL_TEST_CONNECTION_STRING "Server=localhost,1400;Database=yuniqldb;User Id=SA;Password=P@ssw0rd!"
+SETX YUNIQL_TEST_SAMPLEDB "C:\temp\yuniql\samples\basic-sqlserver-sample"
+SETX YUNIQL_TEST_CLI "C:\temp\yuniql\yuniql-cli\bin\release\netcoreapp3.0\win-x64\publish"
+SETX YUNIQL_TEST_HOST "LOCALSERVER"
+```
+
+Run the platform tests from cli
+	
+```console
+cd C:\temp\yuniql\yuniql-tests\platform-tests
+dotnet test -v n
+dotnet test --filter Test_Init -v n
+```
+
+### Further readings
 https://github.com/rdagumampan/yuniql/blob/master/yuniql-tests/platform-tests/README.md
 
 ## Found bugs?
