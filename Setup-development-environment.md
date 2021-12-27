@@ -88,7 +88,7 @@ SETX YUNIQL_TEST_CLI "C:\temp\yuniql\yuniql-cli\bin\release\netcoreapp3.0\win-x6
 SETX YUNIQL_TEST_HOST "LOCALSERVER"
 ```
 
-Run the platform tests from cli
+Run platform tests from cli
 	
 ```console
 cd C:\temp\yuniql\yuniql-tests\platform-tests
