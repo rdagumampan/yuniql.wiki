@@ -110,16 +110,21 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 	```console
 	docker run --name mysql -e MYSQL_ROOT_PASSWORD=app -d -p 3306:3306 mysql:latest --default-authentication-plugin=mysql_native_password
 	```
+* Build latest CLI version
+
+	```
+	cd C:\temp\yuniql\yuniql-cli
+	dotnet publish -c release -r win-x64 /p:publishsinglefile=true /p:publishtrimmed=true
+	```
 
 * Configure your connection string
 
 	```console
-	cd yuniql-plugins\mysql\src
-	dotnet publish -c release -r win-x64 -o ".plugins\mysql"
-
-	SETX YUNIQL_PLUGINS "C:\play\yuniql\yuniql-plugins\mysql\.plugins\mysql"
-	SETX YUNIQL_TEST_TARGET_PLATFORM "mysql"
-	SETX YUNIQL_TEST_CONNECTION_STRING "Server=localhost;Port=3306;Database=yuniqldb;Uid=root;Pwd=app;"
+        SETX YUNIQL_TEST_PLATFORM "mysql"
+        SETX YUNIQL_TEST_CONNECTION_STRING "Server=localhost;Port=3306;Database=yuniqldb;Uid=root;Pwd=P@ssw0rd!;"
+        SETX YUNIQL_TEST_SAMPLEDB "C:\temp\yuniql\samples\basic-mysql-sample"
+        SETX YUNIQL_TEST_CLI "C:\temp\yuniql\yuniql-cli\bin\release\netcoreapp3.0\win-x64\publish"
+        SETX YUNIQL_TEST_HOST "LOCALSERVER"
 	```
 
 * Run the platform tests
@@ -132,6 +137,8 @@ The following steps shows how support MySql plugin was built from a new dotnet c
 
 ### Documentation
 
+* Create new CI in AppVeyor and get the badge
+* Update README, add new supported platform
 * Add page in yuniql-web
 * Add samples in yuniql-examples
 * Write a blog on getting started using the samples repo
