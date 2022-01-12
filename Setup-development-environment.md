@@ -57,6 +57,7 @@ Prepare your target database, here we use SqlServer on Docker
 ```console
 docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd!" -p 1400:1433 -d mcr.microsoft.com/mssql/server:2017-latest
 SETX YUNIQL_CONNECTION_STRING "Server=localhost,1400;Database=helloyuniql;User Id=SA;Password=P@ssw0rd!"
+SETX YUNIQL_PLATFORM "sqlserver"
 ```
 
 Run migrations
@@ -64,7 +65,7 @@ Run migrations
 cd C:\temp\yuniql\yuniql-cli\bin\release\netcoreapp3.0\win-x64\publish\
 
 yuniql run -a -p "c:\temp\yuniql\samples\basic-sqlserver-sample"
-yuniql info
+yuniql list
 ```
 
 #### 5. Run all platform tests for sql server
